@@ -1,0 +1,1262 @@
+[
+ {
+  "texto": "meu gestor está de férias, como altero o aprovador?",
+  "resultado": {
+   "flow_id": "aprovador_ferias",
+   "etapa": "palavra_chave",
+   "detalhe": "gestor esta de ferias",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : meu gestor está de férias, como altero o aprovador?\nFluxo    : aprovador_ferias\nEtapa    : palavra_chave\nDetalhe  : gestor esta de ferias\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "Preciso reprocessar o card SD-4410",
+  "resultado": {
+   "flow_id": "reprocessamento",
+   "etapa": "palavra_chave",
+   "detalhe": "reprocessar",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : Preciso reprocessar o card SD-4410\nFluxo    : reprocessamento\nEtapa    : palavra_chave\nDetalhe  : reprocessar\nNota     : 1.000\nAutomação: perguntar\n  card         = SD-4410              (ok)\n  motivo       = -                    (ok)\n"
+ },
+ {
+  "texto": "O IAC-2231 está travado e apareceu cancelado automaticamente no histórico",
+  "resultado": {
+   "flow_id": "cancelado_automaticamente",
+   "etapa": "palavra_chave",
+   "detalhe": "cancelado automaticamente",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : O IAC-2231 está travado e apareceu cancelado automaticamente no histórico\nFluxo    : cancelado_automaticamente\nEtapa    : palavra_chave\nDetalhe  : cancelado automaticamente\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "card gbd parado em awaiting business approval",
+  "resultado": {
+   "flow_id": "fluxo_gbd",
+   "etapa": "palavra_chave",
+   "detalhe": "awaiting business approval",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : card gbd parado em awaiting business approval\nFluxo    : fluxo_gbd\nEtapa    : palavra_chave\nDetalhe  : awaiting business approval\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "abri um chamado de acesso e o líder não consegue ver nada pra aprovar",
+  "resultado": {
+   "flow_id": "aprovacao_dba",
+   "etapa": "exemplo",
+   "detalhe": "abri solicitacao de acesso a banco de dados e nao tive retorno",
+   "nota": 0.3998091603053435
+  },
+  "saida_testar": "Mensagem : abri um chamado de acesso e o líder não consegue ver nada pra aprovar\nFluxo    : aprovacao_dba\nEtapa    : exemplo\nDetalhe  : abri solicitacao de acesso a banco de dados e nao tive retorno\nNota     : 0.400\nAutomação: não\n"
+ },
+ {
+  "texto": "bom dia pessoal",
+  "resultado": {
+   "flow_id": null,
+   "etapa": "nenhuma",
+   "detalhe": "card nao andou precisa reprocessar",
+   "nota": 0.22448979591836735
+  },
+  "saida_testar": "Mensagem : bom dia pessoal\nFluxo    : Nenhuma das opções\nEtapa    : nenhuma\nDetalhe  : card nao andou precisa reprocessar\nNota     : 0.224\nAutomação: não\n"
+ },
+ {
+  "texto": "preciso reprocessar o SD-1",
+  "resultado": {
+   "flow_id": "reprocessamento",
+   "etapa": "palavra_chave",
+   "detalhe": "reprocessar",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : preciso reprocessar o SD-1\nFluxo    : reprocessamento\nEtapa    : palavra_chave\nDetalhe  : reprocessar\nNota     : 1.000\nAutomação: perguntar\n  card         = SD-1                 (ok)\n  motivo       = -                    (ok)\n"
+ },
+ {
+  "texto": "meu iac travado IAC-5",
+  "resultado": {
+   "flow_id": "iac_travado",
+   "etapa": "palavra_chave",
+   "detalhe": "iac travado",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : meu iac travado IAC-5\nFluxo    : iac_travado\nEtapa    : palavra_chave\nDetalhe  : iac travado\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "meu gestor está de férias, troca o aprovador do SD-7 para matrícula 123",
+  "resultado": {
+   "flow_id": "aprovador_ferias",
+   "etapa": "palavra_chave",
+   "detalhe": "gestor esta de ferias",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : meu gestor está de férias, troca o aprovador do SD-7 para matrícula 123\nFluxo    : aprovador_ferias\nEtapa    : palavra_chave\nDetalhe  : gestor esta de ferias\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "meu gestor está de férias, troca o aprovador do IAC-1",
+  "resultado": {
+   "flow_id": "aprovador_ferias",
+   "etapa": "palavra_chave",
+   "detalhe": "gestor esta de ferias",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : meu gestor está de férias, troca o aprovador do IAC-1\nFluxo    : aprovador_ferias\nEtapa    : palavra_chave\nDetalhe  : gestor esta de ferias\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "meu gestor está de férias, troca o aprovador do SD-8 matricula 1",
+  "resultado": {
+   "flow_id": "aprovador_ferias",
+   "etapa": "palavra_chave",
+   "detalhe": "gestor esta de ferias",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : meu gestor está de férias, troca o aprovador do SD-8 matricula 1\nFluxo    : aprovador_ferias\nEtapa    : palavra_chave\nDetalhe  : gestor esta de ferias\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "obrigado, resolveu!",
+  "resultado": {
+   "flow_id": null,
+   "etapa": "nenhuma",
+   "detalhe": "preciso fechar esse card",
+   "nota": 0.1951219512195122
+  },
+  "saida_testar": "Mensagem : obrigado, resolveu!\nFluxo    : Nenhuma das opções\nEtapa    : nenhuma\nDetalhe  : preciso fechar esse card\nNota     : 0.195\nAutomação: não\n"
+ },
+ {
+  "texto": "o wifi do andar caiu?",
+  "resultado": {
+   "flow_id": null,
+   "etapa": "nenhuma",
+   "detalhe": "como funciona o fluxo de aprovacao do sailpoint",
+   "nota": 0.24016282225237448
+  },
+  "saida_testar": "Mensagem : o wifi do andar caiu?\nFluxo    : Nenhuma das opções\nEtapa    : nenhuma\nDetalhe  : como funciona o fluxo de aprovacao do sailpoint\nNota     : 0.240\nAutomação: não\n"
+ },
+ {
+  "texto": "qual o ramal do RH?",
+  "resultado": {
+   "flow_id": null,
+   "etapa": "nenhuma",
+   "detalhe": "me coloca como relator do card",
+   "nota": 0.2791666666666667
+  },
+  "saida_testar": "Mensagem : qual o ramal do RH?\nFluxo    : Nenhuma das opções\nEtapa    : nenhuma\nDetalhe  : me coloca como relator do card\nNota     : 0.279\nAutomação: não\n"
+ },
+ {
+  "texto": "pode fechar o card SD-99 pra mim",
+  "resultado": {
+   "flow_id": "concluir_card",
+   "etapa": "palavra_chave",
+   "detalhe": "fechar o card",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : pode fechar o card SD-99 pra mim\nFluxo    : concluir_card\nEtapa    : palavra_chave\nDetalhe  : fechar o card\nNota     : 1.000\nAutomação: admin\n  card         = SD-99                (ok)\n"
+ },
+ {
+  "texto": "quero virar reporter do SD-12",
+  "resultado": {
+   "flow_id": "virar_reporter",
+   "etapa": "palavra_chave",
+   "detalhe": "reporter",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : quero virar reporter do SD-12\nFluxo    : virar_reporter\nEtapa    : palavra_chave\nDetalhe  : reporter\nNota     : 1.000\nAutomação: automatico\n  card         = SD-12                (ok)\n"
+ },
+ {
+  "texto": "me coloca como relator do card IAC-3",
+  "resultado": {
+   "flow_id": "virar_reporter",
+   "etapa": "palavra_chave",
+   "detalhe": "me coloca como relator",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : me coloca como relator do card IAC-3\nFluxo    : virar_reporter\nEtapa    : palavra_chave\nDetalhe  : me coloca como relator\nNota     : 1.000\nAutomação: automatico\n  card         = IAC-3                (ok)\n"
+ },
+ {
+  "texto": "card GMS-10 parado há 3 dias",
+  "resultado": {
+   "flow_id": "cards_gms_gct",
+   "etapa": "palavra_chave",
+   "detalhe": "gms-",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : card GMS-10 parado há 3 dias\nFluxo    : cards_gms_gct\nEtapa    : palavra_chave\nDetalhe  : gms-\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "o GCT-7 não anda",
+  "resultado": {
+   "flow_id": "cards_gms_gct",
+   "etapa": "palavra_chave",
+   "detalhe": "gct-",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : o GCT-7 não anda\nFluxo    : cards_gms_gct\nEtapa    : palavra_chave\nDetalhe  : gct-\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "preciso de acesso ao jira no projeto XPTO",
+  "resultado": {
+   "flow_id": "acesso_jira_gdu",
+   "etapa": "palavra_chave",
+   "detalhe": "acesso ao jira",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : preciso de acesso ao jira no projeto XPTO\nFluxo    : acesso_jira_gdu\nEtapa    : palavra_chave\nDetalhe  : acesso ao jira\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "abri pedido no SailPoint e foi pro gestor errado",
+  "resultado": {
+   "flow_id": "acesso_sailpoint",
+   "etapa": "palavra_chave",
+   "detalhe": "sailpoint",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : abri pedido no SailPoint e foi pro gestor errado\nFluxo    : acesso_sailpoint\nEtapa    : palavra_chave\nDetalhe  : sailpoint\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "o dba não aprovou meu acesso ao banco de dados ainda",
+  "resultado": {
+   "flow_id": "aprovacao_dba",
+   "etapa": "palavra_chave",
+   "detalhe": "acesso ao banco de dados",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : o dba não aprovou meu acesso ao banco de dados ainda\nFluxo    : aprovacao_dba\nEtapa    : palavra_chave\nDetalhe  : acesso ao banco de dados\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "meu chamado foi cancelado automaticamente ontem",
+  "resultado": {
+   "flow_id": "cancelado_automaticamente",
+   "etapa": "palavra_chave",
+   "detalhe": "cancelado automaticamente",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : meu chamado foi cancelado automaticamente ontem\nFluxo    : cancelado_automaticamente\nEtapa    : palavra_chave\nDetalhe  : cancelado automaticamente\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "líder não consegue aprovar, não aparece o botão",
+  "resultado": {
+   "flow_id": "aprovador_sem_permissao",
+   "etapa": "palavra_chave",
+   "detalhe": "nao consegue aprovar",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : líder não consegue aprovar, não aparece o botão\nFluxo    : aprovador_sem_permissao\nEtapa    : palavra_chave\nDetalhe  : nao consegue aprovar\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "o GBD-321 está em awaiting business approval faz uma semana",
+  "resultado": {
+   "flow_id": "fluxo_gbd",
+   "etapa": "palavra_chave",
+   "detalhe": "awaiting business approval",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : o GBD-321 está em awaiting business approval faz uma semana\nFluxo    : fluxo_gbd\nEtapa    : palavra_chave\nDetalhe  : awaiting business approval\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "",
+  "resultado": {
+   "flow_id": null,
+   "etapa": "nenhuma",
+   "detalhe": "meu gestor esta de ferias como alterar o aprovador",
+   "nota": 0.0
+  },
+  "saida_testar": "Mensagem : \nFluxo    : Nenhuma das opções\nEtapa    : nenhuma\nDetalhe  : meu gestor esta de ferias como alterar o aprovador\nNota     : 0.000\nAutomação: não\n"
+ },
+ {
+  "texto": "   ",
+  "resultado": {
+   "flow_id": null,
+   "etapa": "nenhuma",
+   "detalhe": "meu gestor esta de ferias como alterar o aprovador",
+   "nota": 0.0
+  },
+  "saida_testar": "Mensagem :    \nFluxo    : Nenhuma das opções\nEtapa    : nenhuma\nDetalhe  : meu gestor esta de ferias como alterar o aprovador\nNota     : 0.000\nAutomação: não\n"
+ },
+ {
+  "texto": ":wave: <@U123>",
+  "resultado": {
+   "flow_id": null,
+   "etapa": "nenhuma",
+   "detalhe": "meu gestor esta de ferias como alterar o aprovador",
+   "nota": 0.0
+  },
+  "saida_testar": "Mensagem : :wave: <@U123>\nFluxo    : Nenhuma das opções\nEtapa    : nenhuma\nDetalhe  : meu gestor esta de ferias como alterar o aprovador\nNota     : 0.000\nAutomação: não\n"
+ },
+ {
+  "texto": "SD-1234",
+  "resultado": {
+   "flow_id": null,
+   "etapa": "nenhuma",
+   "detalhe": "preciso fechar esse card",
+   "nota": 0.06451612903225806
+  },
+  "saida_testar": "Mensagem : SD-1234\nFluxo    : Nenhuma das opções\nEtapa    : nenhuma\nDetalhe  : preciso fechar esse card\nNota     : 0.065\nAutomação: não\n"
+ },
+ {
+  "texto": "aprovador",
+  "resultado": {
+   "flow_id": null,
+   "etapa": "nenhuma",
+   "detalhe": "aprovador saiu de ferias preciso trocar quem aprova",
+   "nota": 0.2125
+  },
+  "saida_testar": "Mensagem : aprovador\nFluxo    : Nenhuma das opções\nEtapa    : nenhuma\nDetalhe  : aprovador saiu de ferias preciso trocar quem aprova\nNota     : 0.212\nAutomação: não\n"
+ },
+ {
+  "texto": "reprocessa ai pfv o SD-77",
+  "resultado": {
+   "flow_id": null,
+   "etapa": "nenhuma",
+   "detalhe": "quem aprova o card de gbd nessa etapa",
+   "nota": 0.23521505376344085
+  },
+  "saida_testar": "Mensagem : reprocessa ai pfv o SD-77\nFluxo    : Nenhuma das opções\nEtapa    : nenhuma\nDetalhe  : quem aprova o card de gbd nessa etapa\nNota     : 0.235\nAutomação: não\n"
+ },
+ {
+  "texto": "tá travado o IAC-9 desde ontem, alguém ajuda?",
+  "resultado": {
+   "flow_id": "iac_travado",
+   "etapa": "palavra_chave",
+   "detalhe": "iac-",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : tá travado o IAC-9 desde ontem, alguém ajuda?\nFluxo    : iac_travado\nEtapa    : palavra_chave\nDetalhe  : iac-\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "meu gestor esta de ferias como alterar o aprovador",
+  "resultado": {
+   "flow_id": "aprovador_ferias",
+   "etapa": "palavra_chave",
+   "detalhe": "gestor esta de ferias",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : meu gestor esta de ferias como alterar o aprovador\nFluxo    : aprovador_ferias\nEtapa    : palavra_chave\nDetalhe  : gestor esta de ferias\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "aprovador saiu de ferias preciso trocar quem aprova",
+  "resultado": {
+   "flow_id": "aprovador_ferias",
+   "etapa": "exemplo",
+   "detalhe": "aprovador saiu de ferias preciso trocar quem aprova",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : aprovador saiu de ferias preciso trocar quem aprova\nFluxo    : aprovador_ferias\nEtapa    : exemplo\nDetalhe  : aprovador saiu de ferias preciso trocar quem aprova\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "como outra pessoa aprova quando o lider esta de ferias",
+  "resultado": {
+   "flow_id": "aprovador_ferias",
+   "etapa": "exemplo",
+   "detalhe": "como outra pessoa aprova quando o lider esta de ferias",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : como outra pessoa aprova quando o lider esta de ferias\nFluxo    : aprovador_ferias\nEtapa    : exemplo\nDetalhe  : como outra pessoa aprova quando o lider esta de ferias\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "preciso direcionar o card para o substituto aprovar",
+  "resultado": {
+   "flow_id": "aprovador_ferias",
+   "etapa": "exemplo",
+   "detalhe": "preciso direcionar o card para o substituto aprovar",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : preciso direcionar o card para o substituto aprovar\nFluxo    : aprovador_ferias\nEtapa    : exemplo\nDetalhe  : preciso direcionar o card para o substituto aprovar\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "aprovador esta de ferias",
+  "resultado": {
+   "flow_id": "aprovador_ferias",
+   "etapa": "palavra_chave",
+   "detalhe": "aprovador esta de ferias",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : aprovador esta de ferias\nFluxo    : aprovador_ferias\nEtapa    : palavra_chave\nDetalhe  : aprovador esta de ferias\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "gestor esta de ferias",
+  "resultado": {
+   "flow_id": "aprovador_ferias",
+   "etapa": "palavra_chave",
+   "detalhe": "gestor esta de ferias",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : gestor esta de ferias\nFluxo    : aprovador_ferias\nEtapa    : palavra_chave\nDetalhe  : gestor esta de ferias\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "coordenador esta de ferias",
+  "resultado": {
+   "flow_id": "aprovador_ferias",
+   "etapa": "palavra_chave",
+   "detalhe": "coordenador esta de ferias",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : coordenador esta de ferias\nFluxo    : aprovador_ferias\nEtapa    : palavra_chave\nDetalhe  : coordenador esta de ferias\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "alterar o aprovador",
+  "resultado": {
+   "flow_id": "aprovador_ferias",
+   "etapa": "palavra_chave",
+   "detalhe": "alterar o aprovador",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : alterar o aprovador\nFluxo    : aprovador_ferias\nEtapa    : palavra_chave\nDetalhe  : alterar o aprovador\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "alteracao do aprovador",
+  "resultado": {
+   "flow_id": "aprovador_ferias",
+   "etapa": "palavra_chave",
+   "detalhe": "alteracao do aprovador",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : alteracao do aprovador\nFluxo    : aprovador_ferias\nEtapa    : palavra_chave\nDetalhe  : alteracao do aprovador\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "trocar aprovador",
+  "resultado": {
+   "flow_id": "aprovador_ferias",
+   "etapa": "palavra_chave",
+   "detalhe": "trocar aprovador",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : trocar aprovador\nFluxo    : aprovador_ferias\nEtapa    : palavra_chave\nDetalhe  : trocar aprovador\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "substituto nao esta conseguindo aprovar",
+  "resultado": {
+   "flow_id": "aprovador_ferias",
+   "etapa": "palavra_chave",
+   "detalhe": "substituto nao esta conseguindo aprovar",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : substituto nao esta conseguindo aprovar\nFluxo    : aprovador_ferias\nEtapa    : palavra_chave\nDetalhe  : substituto nao esta conseguindo aprovar\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "Aprovador de férias ou ausente",
+  "resultado": {
+   "flow_id": "aprovador_ferias",
+   "etapa": "exemplo",
+   "detalhe": "aprovador saiu de ferias preciso trocar quem aprova",
+   "nota": 0.4462962962962963
+  },
+  "saida_testar": "Mensagem : Aprovador de férias ou ausente\nFluxo    : aprovador_ferias\nEtapa    : exemplo\nDetalhe  : aprovador saiu de ferias preciso trocar quem aprova\nNota     : 0.446\nAutomação: não\n"
+ },
+ {
+  "texto": "aprovador abriu o card mas nao aparece o botao de aprovar",
+  "resultado": {
+   "flow_id": "aprovador_sem_permissao",
+   "etapa": "palavra_chave",
+   "detalhe": "nao aparece o botao de aprovar",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : aprovador abriu o card mas nao aparece o botao de aprovar\nFluxo    : aprovador_sem_permissao\nEtapa    : palavra_chave\nDetalhe  : nao aparece o botao de aprovar\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "gestor informou que nao tem permissao para aprovar o card",
+  "resultado": {
+   "flow_id": "aprovador_sem_permissao",
+   "etapa": "exemplo",
+   "detalhe": "gestor informou que nao tem permissao para aprovar o card",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : gestor informou que nao tem permissao para aprovar o card\nFluxo    : aprovador_sem_permissao\nEtapa    : exemplo\nDetalhe  : gestor informou que nao tem permissao para aprovar o card\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "o aprovador aparece no card mas da erro ao aprovar",
+  "resultado": {
+   "flow_id": "aprovador_sem_permissao",
+   "etapa": "palavra_chave",
+   "detalhe": "erro ao aprovar",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : o aprovador aparece no card mas da erro ao aprovar\nFluxo    : aprovador_sem_permissao\nEtapa    : palavra_chave\nDetalhe  : erro ao aprovar\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "meu lider nao consegue visualizar nem aprovar a solicitacao",
+  "resultado": {
+   "flow_id": "aprovador_sem_permissao",
+   "etapa": "exemplo",
+   "detalhe": "meu lider nao consegue visualizar nem aprovar a solicitacao",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : meu lider nao consegue visualizar nem aprovar a solicitacao\nFluxo    : aprovador_sem_permissao\nEtapa    : exemplo\nDetalhe  : meu lider nao consegue visualizar nem aprovar a solicitacao\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "nao tem permissao pra transacionar",
+  "resultado": {
+   "flow_id": "aprovador_sem_permissao",
+   "etapa": "palavra_chave",
+   "detalhe": "nao tem permissao pra transacionar",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : nao tem permissao pra transacionar\nFluxo    : aprovador_sem_permissao\nEtapa    : palavra_chave\nDetalhe  : nao tem permissao pra transacionar\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "nao consegue aprovar",
+  "resultado": {
+   "flow_id": "aprovador_sem_permissao",
+   "etapa": "palavra_chave",
+   "detalhe": "nao consegue aprovar",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : nao consegue aprovar\nFluxo    : aprovador_sem_permissao\nEtapa    : palavra_chave\nDetalhe  : nao consegue aprovar\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "nao ve o botao",
+  "resultado": {
+   "flow_id": "aprovador_sem_permissao",
+   "etapa": "palavra_chave",
+   "detalhe": "nao ve o botao",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : nao ve o botao\nFluxo    : aprovador_sem_permissao\nEtapa    : palavra_chave\nDetalhe  : nao ve o botao\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "nao aparece o botao de aprovar",
+  "resultado": {
+   "flow_id": "aprovador_sem_permissao",
+   "etapa": "palavra_chave",
+   "detalhe": "nao aparece o botao de aprovar",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : nao aparece o botao de aprovar\nFluxo    : aprovador_sem_permissao\nEtapa    : palavra_chave\nDetalhe  : nao aparece o botao de aprovar\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "erro ao aprovar",
+  "resultado": {
+   "flow_id": "aprovador_sem_permissao",
+   "etapa": "palavra_chave",
+   "detalhe": "erro ao aprovar",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : erro ao aprovar\nFluxo    : aprovador_sem_permissao\nEtapa    : palavra_chave\nDetalhe  : erro ao aprovar\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "Aprovador não vê o card ou não consegue aprovar",
+  "resultado": {
+   "flow_id": "aprovador_sem_permissao",
+   "etapa": "palavra_chave",
+   "detalhe": "nao consegue aprovar",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : Aprovador não vê o card ou não consegue aprovar\nFluxo    : aprovador_sem_permissao\nEtapa    : palavra_chave\nDetalhe  : nao consegue aprovar\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "preciso reprocessar esse card que travou",
+  "resultado": {
+   "flow_id": "reprocessamento",
+   "etapa": "palavra_chave",
+   "detalhe": "reprocessar",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : preciso reprocessar esse card que travou\nFluxo    : reprocessamento\nEtapa    : palavra_chave\nDetalhe  : reprocessar\nNota     : 1.000\nAutomação: perguntar\n  card         = -                    (ERRO: Campo obrigatório.)\n  motivo       = -                    (ok)\n"
+ },
+ {
+  "texto": "tem como mandar reprocessar a integracao",
+  "resultado": {
+   "flow_id": "reprocessamento",
+   "etapa": "palavra_chave",
+   "detalhe": "reprocessar",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : tem como mandar reprocessar a integracao\nFluxo    : reprocessamento\nEtapa    : palavra_chave\nDetalhe  : reprocessar\nNota     : 1.000\nAutomação: perguntar\n  card         = -                    (ERRO: Campo obrigatório.)\n  motivo       = -                    (ok)\n"
+ },
+ {
+  "texto": "card nao andou precisa reprocessar",
+  "resultado": {
+   "flow_id": "reprocessamento",
+   "etapa": "palavra_chave",
+   "detalhe": "reprocessar",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : card nao andou precisa reprocessar\nFluxo    : reprocessamento\nEtapa    : palavra_chave\nDetalhe  : reprocessar\nNota     : 1.000\nAutomação: perguntar\n  card         = -                    (ERRO: Campo obrigatório.)\n  motivo       = -                    (ok)\n"
+ },
+ {
+  "texto": "reprocessar",
+  "resultado": {
+   "flow_id": "reprocessamento",
+   "etapa": "palavra_chave",
+   "detalhe": "reprocessar",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : reprocessar\nFluxo    : reprocessamento\nEtapa    : palavra_chave\nDetalhe  : reprocessar\nNota     : 1.000\nAutomação: perguntar\n  card         = -                    (ERRO: Campo obrigatório.)\n  motivo       = -                    (ok)\n"
+ },
+ {
+  "texto": "reprocessamento",
+  "resultado": {
+   "flow_id": "reprocessamento",
+   "etapa": "palavra_chave",
+   "detalhe": "reprocessamento",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : reprocessamento\nFluxo    : reprocessamento\nEtapa    : palavra_chave\nDetalhe  : reprocessamento\nNota     : 1.000\nAutomação: perguntar\n  card         = -                    (ERRO: Campo obrigatório.)\n  motivo       = -                    (ok)\n"
+ },
+ {
+  "texto": "Reprocessamento de card ou integração",
+  "resultado": {
+   "flow_id": "reprocessamento",
+   "etapa": "palavra_chave",
+   "detalhe": "reprocessamento",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : Reprocessamento de card ou integração\nFluxo    : reprocessamento\nEtapa    : palavra_chave\nDetalhe  : reprocessamento\nNota     : 1.000\nAutomação: perguntar\n  card         = -                    (ERRO: Campo obrigatório.)\n  motivo       = -                    (ok)\n"
+ },
+ {
+  "texto": "meu card iac esta travado no mesmo status",
+  "resultado": {
+   "flow_id": "iac_travado",
+   "etapa": "exemplo",
+   "detalhe": "meu card iac esta travado no mesmo status",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : meu card iac esta travado no mesmo status\nFluxo    : iac_travado\nEtapa    : exemplo\nDetalhe  : meu card iac esta travado no mesmo status\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "abri um iac mas nao avancou no fluxo",
+  "resultado": {
+   "flow_id": "iac_travado",
+   "etapa": "exemplo",
+   "detalhe": "abri um iac mas nao avancou no fluxo",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : abri um iac mas nao avancou no fluxo\nFluxo    : iac_travado\nEtapa    : exemplo\nDetalhe  : abri um iac mas nao avancou no fluxo\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "preciso de ajuda com um card de iac parado",
+  "resultado": {
+   "flow_id": "iac_travado",
+   "etapa": "exemplo",
+   "detalhe": "preciso de ajuda com um card de iac parado",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : preciso de ajuda com um card de iac parado\nFluxo    : iac_travado\nEtapa    : exemplo\nDetalhe  : preciso de ajuda com um card de iac parado\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "iac-",
+  "resultado": {
+   "flow_id": "iac_travado",
+   "etapa": "palavra_chave",
+   "detalhe": "iac-",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : iac-\nFluxo    : iac_travado\nEtapa    : palavra_chave\nDetalhe  : iac-\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "iac travado",
+  "resultado": {
+   "flow_id": "iac_travado",
+   "etapa": "palavra_chave",
+   "detalhe": "iac travado",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : iac travado\nFluxo    : iac_travado\nEtapa    : palavra_chave\nDetalhe  : iac travado\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "Card IAC travado ou com erro",
+  "resultado": {
+   "flow_id": "iac_travado",
+   "etapa": "palavra_chave",
+   "detalhe": "iac travado",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : Card IAC travado ou com erro\nFluxo    : iac_travado\nEtapa    : palavra_chave\nDetalhe  : iac travado\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "meu card foi cancelado automaticamente sem eu mexer",
+  "resultado": {
+   "flow_id": "cancelado_automaticamente",
+   "etapa": "palavra_chave",
+   "detalhe": "cancelado automaticamente",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : meu card foi cancelado automaticamente sem eu mexer\nFluxo    : cancelado_automaticamente\nEtapa    : palavra_chave\nDetalhe  : cancelado automaticamente\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "por que a solicitacao entrou como cancelada automaticamente",
+  "resultado": {
+   "flow_id": "cancelado_automaticamente",
+   "etapa": "exemplo",
+   "detalhe": "por que a solicitacao entrou como cancelada automaticamente",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : por que a solicitacao entrou como cancelada automaticamente\nFluxo    : cancelado_automaticamente\nEtapa    : exemplo\nDetalhe  : por que a solicitacao entrou como cancelada automaticamente\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "o chamado fechou sozinho por cancelamento automatico",
+  "resultado": {
+   "flow_id": "cancelado_automaticamente",
+   "etapa": "palavra_chave",
+   "detalhe": "cancelamento automatico",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : o chamado fechou sozinho por cancelamento automatico\nFluxo    : cancelado_automaticamente\nEtapa    : palavra_chave\nDetalhe  : cancelamento automatico\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "cancelado automaticamente",
+  "resultado": {
+   "flow_id": "cancelado_automaticamente",
+   "etapa": "palavra_chave",
+   "detalhe": "cancelado automaticamente",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : cancelado automaticamente\nFluxo    : cancelado_automaticamente\nEtapa    : palavra_chave\nDetalhe  : cancelado automaticamente\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "cancelou sozinho",
+  "resultado": {
+   "flow_id": "cancelado_automaticamente",
+   "etapa": "palavra_chave",
+   "detalhe": "cancelou sozinho",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : cancelou sozinho\nFluxo    : cancelado_automaticamente\nEtapa    : palavra_chave\nDetalhe  : cancelou sozinho\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "cancelamento automatico",
+  "resultado": {
+   "flow_id": "cancelado_automaticamente",
+   "etapa": "palavra_chave",
+   "detalhe": "cancelamento automatico",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : cancelamento automatico\nFluxo    : cancelado_automaticamente\nEtapa    : palavra_chave\nDetalhe  : cancelamento automatico\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "Card cancelado automaticamente",
+  "resultado": {
+   "flow_id": "cancelado_automaticamente",
+   "etapa": "palavra_chave",
+   "detalhe": "cancelado automaticamente",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : Card cancelado automaticamente\nFluxo    : cancelado_automaticamente\nEtapa    : palavra_chave\nDetalhe  : cancelado automaticamente\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "card aprovado pelo lider mas parado aguardando dba",
+  "resultado": {
+   "flow_id": "aprovacao_dba",
+   "etapa": "palavra_chave",
+   "detalhe": "aguardando dba",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : card aprovado pelo lider mas parado aguardando dba\nFluxo    : aprovacao_dba\nEtapa    : palavra_chave\nDetalhe  : aguardando dba\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "abri solicitacao de acesso a banco de dados e nao tive retorno",
+  "resultado": {
+   "flow_id": "aprovacao_dba",
+   "etapa": "exemplo",
+   "detalhe": "abri solicitacao de acesso a banco de dados e nao tive retorno",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : abri solicitacao de acesso a banco de dados e nao tive retorno\nFluxo    : aprovacao_dba\nEtapa    : exemplo\nDetalhe  : abri solicitacao de acesso a banco de dados e nao tive retorno\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "preciso que um dba aprove meu card de acesso",
+  "resultado": {
+   "flow_id": "aprovacao_dba",
+   "etapa": "exemplo",
+   "detalhe": "preciso que um dba aprove meu card de acesso",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : preciso que um dba aprove meu card de acesso\nFluxo    : aprovacao_dba\nEtapa    : exemplo\nDetalhe  : preciso que um dba aprove meu card de acesso\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "aguardando um dba",
+  "resultado": {
+   "flow_id": "aprovacao_dba",
+   "etapa": "palavra_chave",
+   "detalhe": "aguardando um dba",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : aguardando um dba\nFluxo    : aprovacao_dba\nEtapa    : palavra_chave\nDetalhe  : aguardando um dba\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "aguardando dba",
+  "resultado": {
+   "flow_id": "aprovacao_dba",
+   "etapa": "palavra_chave",
+   "detalhe": "aguardando dba",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : aguardando dba\nFluxo    : aprovacao_dba\nEtapa    : palavra_chave\nDetalhe  : aguardando dba\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "aprovacao de dba",
+  "resultado": {
+   "flow_id": "aprovacao_dba",
+   "etapa": "palavra_chave",
+   "detalhe": "aprovacao de dba",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : aprovacao de dba\nFluxo    : aprovacao_dba\nEtapa    : palavra_chave\nDetalhe  : aprovacao de dba\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "acesso a bancos de dados",
+  "resultado": {
+   "flow_id": "aprovacao_dba",
+   "etapa": "palavra_chave",
+   "detalhe": "acesso a bancos de dados",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : acesso a bancos de dados\nFluxo    : aprovacao_dba\nEtapa    : palavra_chave\nDetalhe  : acesso a bancos de dados\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "acesso ao banco de dados",
+  "resultado": {
+   "flow_id": "aprovacao_dba",
+   "etapa": "palavra_chave",
+   "detalhe": "acesso ao banco de dados",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : acesso ao banco de dados\nFluxo    : aprovacao_dba\nEtapa    : palavra_chave\nDetalhe  : acesso ao banco de dados\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "Aprovação ou retorno de DBA",
+  "resultado": {
+   "flow_id": null,
+   "etapa": "nenhuma",
+   "detalhe": "duvida sobre aprovacao de acesso no sailpoint",
+   "nota": 0.3222222222222222
+  },
+  "saida_testar": "Mensagem : Aprovação ou retorno de DBA\nFluxo    : Nenhuma das opções\nEtapa    : nenhuma\nDetalhe  : duvida sobre aprovacao de acesso no sailpoint\nNota     : 0.322\nAutomação: não\n"
+ },
+ {
+  "texto": "abri solicitacao de acesso no sailpoint e caiu pro gestor errado",
+  "resultado": {
+   "flow_id": "acesso_sailpoint",
+   "etapa": "palavra_chave",
+   "detalhe": "sailpoint",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : abri solicitacao de acesso no sailpoint e caiu pro gestor errado\nFluxo    : acesso_sailpoint\nEtapa    : palavra_chave\nDetalhe  : sailpoint\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "duvida sobre aprovacao de acesso no sailpoint",
+  "resultado": {
+   "flow_id": "acesso_sailpoint",
+   "etapa": "palavra_chave",
+   "detalhe": "sailpoint",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : duvida sobre aprovacao de acesso no sailpoint\nFluxo    : acesso_sailpoint\nEtapa    : palavra_chave\nDetalhe  : sailpoint\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "como funciona o fluxo de aprovacao do sailpoint",
+  "resultado": {
+   "flow_id": "acesso_sailpoint",
+   "etapa": "palavra_chave",
+   "detalhe": "sailpoint",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : como funciona o fluxo de aprovacao do sailpoint\nFluxo    : acesso_sailpoint\nEtapa    : palavra_chave\nDetalhe  : sailpoint\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "sailpoint",
+  "resultado": {
+   "flow_id": "acesso_sailpoint",
+   "etapa": "palavra_chave",
+   "detalhe": "sailpoint",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : sailpoint\nFluxo    : acesso_sailpoint\nEtapa    : palavra_chave\nDetalhe  : sailpoint\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "gestao de acessos",
+  "resultado": {
+   "flow_id": "acesso_sailpoint",
+   "etapa": "palavra_chave",
+   "detalhe": "gestao de acessos",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : gestao de acessos\nFluxo    : acesso_sailpoint\nEtapa    : palavra_chave\nDetalhe  : gestao de acessos\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "Solicitação de acesso via SailPoint",
+  "resultado": {
+   "flow_id": "acesso_sailpoint",
+   "etapa": "palavra_chave",
+   "detalhe": "sailpoint",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : Solicitação de acesso via SailPoint\nFluxo    : acesso_sailpoint\nEtapa    : palavra_chave\nDetalhe  : sailpoint\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "preciso de ajuda com o fluxo de aprovacao de gbd",
+  "resultado": {
+   "flow_id": "fluxo_gbd",
+   "etapa": "palavra_chave",
+   "detalhe": "fluxo de aprovacao de gbd",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : preciso de ajuda com o fluxo de aprovacao de gbd\nFluxo    : fluxo_gbd\nEtapa    : palavra_chave\nDetalhe  : fluxo de aprovacao de gbd\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "quem aprova o card de gbd nessa etapa",
+  "resultado": {
+   "flow_id": "fluxo_gbd",
+   "etapa": "exemplo",
+   "detalhe": "quem aprova o card de gbd nessa etapa",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : quem aprova o card de gbd nessa etapa\nFluxo    : fluxo_gbd\nEtapa    : exemplo\nDetalhe  : quem aprova o card de gbd nessa etapa\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "gbd-",
+  "resultado": {
+   "flow_id": "fluxo_gbd",
+   "etapa": "palavra_chave",
+   "detalhe": "gbd-",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : gbd-\nFluxo    : fluxo_gbd\nEtapa    : palavra_chave\nDetalhe  : gbd-\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "awaiting business approval",
+  "resultado": {
+   "flow_id": "fluxo_gbd",
+   "etapa": "palavra_chave",
+   "detalhe": "awaiting business approval",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : awaiting business approval\nFluxo    : fluxo_gbd\nEtapa    : palavra_chave\nDetalhe  : awaiting business approval\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "fluxo de aprovacao de gbd",
+  "resultado": {
+   "flow_id": "fluxo_gbd",
+   "etapa": "palavra_chave",
+   "detalhe": "fluxo de aprovacao de gbd",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : fluxo de aprovacao de gbd\nFluxo    : fluxo_gbd\nEtapa    : palavra_chave\nDetalhe  : fluxo de aprovacao de gbd\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "Aprovação de negócio e fluxo GBD",
+  "resultado": {
+   "flow_id": "fluxo_gbd",
+   "etapa": "exemplo",
+   "detalhe": "preciso de ajuda com o fluxo de aprovacao de gbd",
+   "nota": 0.4
+  },
+  "saida_testar": "Mensagem : Aprovação de negócio e fluxo GBD\nFluxo    : fluxo_gbd\nEtapa    : exemplo\nDetalhe  : preciso de ajuda com o fluxo de aprovacao de gbd\nNota     : 0.400\nAutomação: não\n"
+ },
+ {
+  "texto": "preciso de ajuda com o andamento de um card gms",
+  "resultado": {
+   "flow_id": "cards_gms_gct",
+   "etapa": "exemplo",
+   "detalhe": "preciso de ajuda com o andamento de um card gms",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : preciso de ajuda com o andamento de um card gms\nFluxo    : cards_gms_gct\nEtapa    : exemplo\nDetalhe  : preciso de ajuda com o andamento de um card gms\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "meu chamado gct esta parado aguardando aprovacao",
+  "resultado": {
+   "flow_id": "cards_gms_gct",
+   "etapa": "exemplo",
+   "detalhe": "meu chamado gct esta parado aguardando aprovacao",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : meu chamado gct esta parado aguardando aprovacao\nFluxo    : cards_gms_gct\nEtapa    : exemplo\nDetalhe  : meu chamado gct esta parado aguardando aprovacao\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "como destravar uma solicitacao gct ou gms",
+  "resultado": {
+   "flow_id": "cards_gms_gct",
+   "etapa": "exemplo",
+   "detalhe": "como destravar uma solicitacao gct ou gms",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : como destravar uma solicitacao gct ou gms\nFluxo    : cards_gms_gct\nEtapa    : exemplo\nDetalhe  : como destravar uma solicitacao gct ou gms\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "gms-",
+  "resultado": {
+   "flow_id": "cards_gms_gct",
+   "etapa": "palavra_chave",
+   "detalhe": "gms-",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : gms-\nFluxo    : cards_gms_gct\nEtapa    : palavra_chave\nDetalhe  : gms-\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "gct-",
+  "resultado": {
+   "flow_id": "cards_gms_gct",
+   "etapa": "palavra_chave",
+   "detalhe": "gct-",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : gct-\nFluxo    : cards_gms_gct\nEtapa    : palavra_chave\nDetalhe  : gct-\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "Dúvidas em cards GMS ou GCT",
+  "resultado": {
+   "flow_id": null,
+   "etapa": "nenhuma",
+   "detalhe": "como destravar uma solicitacao gct ou gms",
+   "nota": 0.3411764705882353
+  },
+  "saida_testar": "Mensagem : Dúvidas em cards GMS ou GCT\nFluxo    : Nenhuma das opções\nEtapa    : nenhuma\nDetalhe  : como destravar uma solicitacao gct ou gms\nNota     : 0.341\nAutomação: não\n"
+ },
+ {
+  "texto": "fiz solicitacao de acesso ao jira e preciso de ajuda",
+  "resultado": {
+   "flow_id": "acesso_jira_gdu",
+   "etapa": "palavra_chave",
+   "detalhe": "acesso ao jira",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : fiz solicitacao de acesso ao jira e preciso de ajuda\nFluxo    : acesso_jira_gdu\nEtapa    : palavra_chave\nDetalhe  : acesso ao jira\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "abri um card gdu e quero saber o status",
+  "resultado": {
+   "flow_id": "acesso_jira_gdu",
+   "etapa": "exemplo",
+   "detalhe": "abri um card gdu e quero saber o status",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : abri um card gdu e quero saber o status\nFluxo    : acesso_jira_gdu\nEtapa    : exemplo\nDetalhe  : abri um card gdu e quero saber o status\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "estou sem acesso para abrir card no jira",
+  "resultado": {
+   "flow_id": "acesso_jira_gdu",
+   "etapa": "exemplo",
+   "detalhe": "estou sem acesso para abrir card no jira",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : estou sem acesso para abrir card no jira\nFluxo    : acesso_jira_gdu\nEtapa    : exemplo\nDetalhe  : estou sem acesso para abrir card no jira\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "gdu-",
+  "resultado": {
+   "flow_id": "acesso_jira_gdu",
+   "etapa": "palavra_chave",
+   "detalhe": "gdu-",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : gdu-\nFluxo    : acesso_jira_gdu\nEtapa    : palavra_chave\nDetalhe  : gdu-\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "acesso ao jira",
+  "resultado": {
+   "flow_id": "acesso_jira_gdu",
+   "etapa": "palavra_chave",
+   "detalhe": "acesso ao jira",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : acesso ao jira\nFluxo    : acesso_jira_gdu\nEtapa    : palavra_chave\nDetalhe  : acesso ao jira\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "permissao no jira",
+  "resultado": {
+   "flow_id": "acesso_jira_gdu",
+   "etapa": "palavra_chave",
+   "detalhe": "permissao no jira",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : permissao no jira\nFluxo    : acesso_jira_gdu\nEtapa    : palavra_chave\nDetalhe  : permissao no jira\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "Acesso ao Jira ou demandas GDU",
+  "resultado": {
+   "flow_id": "acesso_jira_gdu",
+   "etapa": "palavra_chave",
+   "detalhe": "acesso ao jira",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : Acesso ao Jira ou demandas GDU\nFluxo    : acesso_jira_gdu\nEtapa    : palavra_chave\nDetalhe  : acesso ao jira\nNota     : 1.000\nAutomação: não\n"
+ },
+ {
+  "texto": "pode concluir o card para mim",
+  "resultado": {
+   "flow_id": "concluir_card",
+   "etapa": "palavra_chave",
+   "detalhe": "concluir o card",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : pode concluir o card para mim\nFluxo    : concluir_card\nEtapa    : palavra_chave\nDetalhe  : concluir o card\nNota     : 1.000\nAutomação: admin\n  card         = -                    (ERRO: Campo obrigatório.)\n"
+ },
+ {
+  "texto": "preciso fechar esse card",
+  "resultado": {
+   "flow_id": "concluir_card",
+   "etapa": "exemplo",
+   "detalhe": "preciso fechar esse card",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : preciso fechar esse card\nFluxo    : concluir_card\nEtapa    : exemplo\nDetalhe  : preciso fechar esse card\nNota     : 1.000\nAutomação: admin\n  card         = -                    (ERRO: Campo obrigatório.)\n"
+ },
+ {
+  "texto": "quero encerrar o chamado que ja foi resolvido",
+  "resultado": {
+   "flow_id": "concluir_card",
+   "etapa": "exemplo",
+   "detalhe": "quero encerrar o chamado que ja foi resolvido",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : quero encerrar o chamado que ja foi resolvido\nFluxo    : concluir_card\nEtapa    : exemplo\nDetalhe  : quero encerrar o chamado que ja foi resolvido\nNota     : 1.000\nAutomação: admin\n  card         = -                    (ERRO: Campo obrigatório.)\n"
+ },
+ {
+  "texto": "concluir o card",
+  "resultado": {
+   "flow_id": "concluir_card",
+   "etapa": "palavra_chave",
+   "detalhe": "concluir o card",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : concluir o card\nFluxo    : concluir_card\nEtapa    : palavra_chave\nDetalhe  : concluir o card\nNota     : 1.000\nAutomação: admin\n  card         = -                    (ERRO: Campo obrigatório.)\n"
+ },
+ {
+  "texto": "concluir card",
+  "resultado": {
+   "flow_id": "concluir_card",
+   "etapa": "palavra_chave",
+   "detalhe": "concluir card",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : concluir card\nFluxo    : concluir_card\nEtapa    : palavra_chave\nDetalhe  : concluir card\nNota     : 1.000\nAutomação: admin\n  card         = -                    (ERRO: Campo obrigatório.)\n"
+ },
+ {
+  "texto": "finalizar o card",
+  "resultado": {
+   "flow_id": "concluir_card",
+   "etapa": "palavra_chave",
+   "detalhe": "finalizar o card",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : finalizar o card\nFluxo    : concluir_card\nEtapa    : palavra_chave\nDetalhe  : finalizar o card\nNota     : 1.000\nAutomação: admin\n  card         = -                    (ERRO: Campo obrigatório.)\n"
+ },
+ {
+  "texto": "fechar o card",
+  "resultado": {
+   "flow_id": "concluir_card",
+   "etapa": "palavra_chave",
+   "detalhe": "fechar o card",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : fechar o card\nFluxo    : concluir_card\nEtapa    : palavra_chave\nDetalhe  : fechar o card\nNota     : 1.000\nAutomação: admin\n  card         = -                    (ERRO: Campo obrigatório.)\n"
+ },
+ {
+  "texto": "encerrar o card",
+  "resultado": {
+   "flow_id": "concluir_card",
+   "etapa": "palavra_chave",
+   "detalhe": "encerrar o card",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : encerrar o card\nFluxo    : concluir_card\nEtapa    : palavra_chave\nDetalhe  : encerrar o card\nNota     : 1.000\nAutomação: admin\n  card         = -                    (ERRO: Campo obrigatório.)\n"
+ },
+ {
+  "texto": "mover para done",
+  "resultado": {
+   "flow_id": "concluir_card",
+   "etapa": "palavra_chave",
+   "detalhe": "mover para done",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : mover para done\nFluxo    : concluir_card\nEtapa    : palavra_chave\nDetalhe  : mover para done\nNota     : 1.000\nAutomação: admin\n  card         = -                    (ERRO: Campo obrigatório.)\n"
+ },
+ {
+  "texto": "marcar como concluido",
+  "resultado": {
+   "flow_id": "concluir_card",
+   "etapa": "palavra_chave",
+   "detalhe": "marcar como concluido",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : marcar como concluido\nFluxo    : concluir_card\nEtapa    : palavra_chave\nDetalhe  : marcar como concluido\nNota     : 1.000\nAutomação: admin\n  card         = -                    (ERRO: Campo obrigatório.)\n"
+ },
+ {
+  "texto": "Concluir card",
+  "resultado": {
+   "flow_id": "concluir_card",
+   "etapa": "palavra_chave",
+   "detalhe": "concluir card",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : Concluir card\nFluxo    : concluir_card\nEtapa    : palavra_chave\nDetalhe  : concluir card\nNota     : 1.000\nAutomação: admin\n  card         = -                    (ERRO: Campo obrigatório.)\n"
+ },
+ {
+  "texto": "quero ser o reporter desse card",
+  "resultado": {
+   "flow_id": "virar_reporter",
+   "etapa": "palavra_chave",
+   "detalhe": "reporter",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : quero ser o reporter desse card\nFluxo    : virar_reporter\nEtapa    : palavra_chave\nDetalhe  : reporter\nNota     : 1.000\nAutomação: automatico\n  card         = -                    (ERRO: Campo obrigatório.)\n"
+ },
+ {
+  "texto": "me coloca como relator do card",
+  "resultado": {
+   "flow_id": "virar_reporter",
+   "etapa": "palavra_chave",
+   "detalhe": "me coloca como relator",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : me coloca como relator do card\nFluxo    : virar_reporter\nEtapa    : palavra_chave\nDetalhe  : me coloca como relator\nNota     : 1.000\nAutomação: automatico\n  card         = -                    (ERRO: Campo obrigatório.)\n"
+ },
+ {
+  "texto": "troca o reporter para mim",
+  "resultado": {
+   "flow_id": "virar_reporter",
+   "etapa": "palavra_chave",
+   "detalhe": "reporter",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : troca o reporter para mim\nFluxo    : virar_reporter\nEtapa    : palavra_chave\nDetalhe  : reporter\nNota     : 1.000\nAutomação: automatico\n  card         = -                    (ERRO: Campo obrigatório.)\n"
+ },
+ {
+  "texto": "reporter",
+  "resultado": {
+   "flow_id": "virar_reporter",
+   "etapa": "palavra_chave",
+   "detalhe": "reporter",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : reporter\nFluxo    : virar_reporter\nEtapa    : palavra_chave\nDetalhe  : reporter\nNota     : 1.000\nAutomação: automatico\n  card         = -                    (ERRO: Campo obrigatório.)\n"
+ },
+ {
+  "texto": "relator do card",
+  "resultado": {
+   "flow_id": "virar_reporter",
+   "etapa": "palavra_chave",
+   "detalhe": "relator do card",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : relator do card\nFluxo    : virar_reporter\nEtapa    : palavra_chave\nDetalhe  : relator do card\nNota     : 1.000\nAutomação: automatico\n  card         = -                    (ERRO: Campo obrigatório.)\n"
+ },
+ {
+  "texto": "me coloca como relator",
+  "resultado": {
+   "flow_id": "virar_reporter",
+   "etapa": "palavra_chave",
+   "detalhe": "me coloca como relator",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : me coloca como relator\nFluxo    : virar_reporter\nEtapa    : palavra_chave\nDetalhe  : me coloca como relator\nNota     : 1.000\nAutomação: automatico\n  card         = -                    (ERRO: Campo obrigatório.)\n"
+ },
+ {
+  "texto": "me colocar como relator",
+  "resultado": {
+   "flow_id": "virar_reporter",
+   "etapa": "palavra_chave",
+   "detalhe": "me colocar como relator",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : me colocar como relator\nFluxo    : virar_reporter\nEtapa    : palavra_chave\nDetalhe  : me colocar como relator\nNota     : 1.000\nAutomação: automatico\n  card         = -                    (ERRO: Campo obrigatório.)\n"
+ },
+ {
+  "texto": "Definir você como reporter",
+  "resultado": {
+   "flow_id": "virar_reporter",
+   "etapa": "palavra_chave",
+   "detalhe": "reporter",
+   "nota": 1.0
+  },
+  "saida_testar": "Mensagem : Definir você como reporter\nFluxo    : virar_reporter\nEtapa    : palavra_chave\nDetalhe  : reporter\nNota     : 1.000\nAutomação: automatico\n  card         = -                    (ERRO: Campo obrigatório.)\n"
+ }
+]

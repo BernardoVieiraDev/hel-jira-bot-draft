@@ -1,0 +1,381 @@
+{
+  "info": {
+    "data": "2026-12-13",
+    "fluxos": "config/fluxos_itsm.json",
+    "dados": "dados/avaliacao/itsm_teste.jsonl",
+    "n_fluxos": 40,
+    "n_treino": 1223,
+    "n_itens": 400,
+    "n_escopo": 320,
+    "n_fora": 60,
+    "n_multi": 20,
+    "automacoes": [
+      "concluir_card",
+      "reprocessamento",
+      "virar_reporter"
+    ],
+    "maquina": "Linux x86_64, Python 3.10.12"
+  },
+  "resultados": {
+    "tfidf_logreg": {
+      "n": 400,
+      "n_escopo": 320,
+      "acuracia": 0.646875,
+      "f1_macro": 0.7395781097986983,
+      "top3": 0.990625,
+      "far": 0.11666666666666667,
+      "frr": 0.303125,
+      "disparo_errado": 0.005,
+      "disparos_errados": 2,
+      "multi_top3": 1.0,
+      "multi_acerto": 0.95,
+      "ms_p50": 3.5690469994733576,
+      "ms_p95": 5.207878200781125,
+      "pct_llm": 0.0,
+      "por_tipo": {
+        "com_card": 0.6,
+        "curta": 0.8,
+        "erro_digitacao": 0.875,
+        "fora_escopo": 0.8833333333333333,
+        "longa": 0.575,
+        "multi": 0.95,
+        "parafrase": 0.6,
+        "vizinho_confundivel": 0.55
+      },
+      "confusoes": [
+        [
+          "acesso_jira_gdu",
+          "jira_projeto_board",
+          2
+        ],
+        [
+          "acesso_revogacao",
+          "acesso_solicitacao",
+          2
+        ],
+        [
+          "politica_excecao",
+          "acesso_privilegiado",
+          1
+        ],
+        [
+          "lgpd_dados_pessoais",
+          "fornecedores_terceiros",
+          1
+        ],
+        [
+          "acesso_sailpoint",
+          "acesso_solicitacao",
+          1
+        ],
+        [
+          "aprovador_sem_permissao",
+          "aprovador_ferias",
+          1
+        ],
+        [
+          "cancelado_automaticamente",
+          "card_travado",
+          1
+        ],
+        [
+          "aprovador_ferias",
+          "licencas_software",
+          1
+        ],
+        [
+          "mudanca_emergencial",
+          "mudanca_cab",
+          1
+        ],
+        [
+          "cards_gms_gct",
+          "card_travado",
+          1
+        ]
+      ],
+      "f1_ic95": [
+        0.677176139254887,
+        0.7685517620149815
+      ],
+      "far_ic95": [
+        0.041068493150684934,
+        0.2037037037037037
+      ],
+      "treino_s": 1.6699613799974031
+    },
+    "bm25": {
+      "n": 400,
+      "n_escopo": 320,
+      "acuracia": 0.715625,
+      "f1_macro": 0.7914090566296451,
+      "top3": 0.9625,
+      "far": 0.15,
+      "frr": 0.221875,
+      "disparo_errado": 0.0075,
+      "disparos_errados": 3,
+      "multi_top3": 1.0,
+      "multi_acerto": 0.7,
+      "ms_p50": 0.29710399940086063,
+      "ms_p95": 0.5499469989445062,
+      "pct_llm": 0.0,
+      "por_tipo": {
+        "com_card": 0.75,
+        "curta": 0.675,
+        "erro_digitacao": 0.7,
+        "fora_escopo": 0.85,
+        "longa": 0.825,
+        "multi": 0.7,
+        "parafrase": 0.74,
+        "vizinho_confundivel": 0.6166666666666667
+      },
+      "confusoes": [
+        [
+          "acesso_revogacao",
+          "acesso_solicitacao",
+          2
+        ],
+        [
+          "politica_excecao",
+          "acesso_privilegiado",
+          1
+        ],
+        [
+          "incidente_abertura",
+          "politica_excecao",
+          1
+        ],
+        [
+          "concluir_card",
+          "virar_reporter",
+          1
+        ],
+        [
+          "fornecedores_terceiros",
+          "acesso_revogacao",
+          1
+        ],
+        [
+          "acesso_revogacao",
+          "concluir_card",
+          1
+        ],
+        [
+          "card_travado",
+          "aprovacao_dba",
+          1
+        ],
+        [
+          "incidente_escalonamento",
+          "incidente_abertura",
+          1
+        ],
+        [
+          "janela_congelamento",
+          "mudanca_abertura",
+          1
+        ],
+        [
+          "mudanca_emergencial",
+          "mudanca_cab",
+          1
+        ]
+      ],
+      "f1_ic95": [
+        0.7349982608954606,
+        0.8206086403617658
+      ],
+      "far_ic95": [
+        0.06556486101211689,
+        0.24591351865051078
+      ],
+      "treino_s": 0.03711353200196754
+    },
+    "hibrido": {
+      "n": 400,
+      "n_escopo": 320,
+      "acuracia": 0.6875,
+      "f1_macro": 0.7820855778208723,
+      "top3": 0.9875,
+      "far": 0.1,
+      "frr": 0.28125,
+      "disparo_errado": 0.005,
+      "disparos_errados": 2,
+      "multi_top3": 1.0,
+      "multi_acerto": 0.95,
+      "ms_p50": 7.49155400080781,
+      "ms_p95": 10.446543552643561,
+      "pct_llm": 0.0,
+      "por_tipo": {
+        "com_card": 0.775,
+        "curta": 0.8,
+        "erro_digitacao": 0.85,
+        "fora_escopo": 0.9,
+        "longa": 0.65,
+        "multi": 0.95,
+        "parafrase": 0.64,
+        "vizinho_confundivel": 0.55
+      },
+      "confusoes": [
+        [
+          "acesso_jira_gdu",
+          "jira_projeto_board",
+          2
+        ],
+        [
+          "politica_excecao",
+          "acesso_privilegiado",
+          1
+        ],
+        [
+          "politica_excecao",
+          "lgpd_dados_pessoais",
+          1
+        ],
+        [
+          "aprovador_sem_permissao",
+          "aprovador_ferias",
+          1
+        ],
+        [
+          "acesso_revogacao",
+          "acesso_solicitacao",
+          1
+        ],
+        [
+          "mudanca_emergencial",
+          "mudanca_cab",
+          1
+        ],
+        [
+          "cards_gms_gct",
+          "card_travado",
+          1
+        ],
+        [
+          "base_conhecimento",
+          "transferir_fila",
+          1
+        ],
+        [
+          "jira_workflow_campos",
+          "reprocessamento",
+          1
+        ]
+      ],
+      "f1_ic95": [
+        0.7252174998741371,
+        0.811575643070427
+      ],
+      "far_ic95": [
+        0.029850746268656716,
+        0.18867924528301888
+      ],
+      "treino_s": 1.5630029539970565
+    }
+  },
+  "nao_avaliados": {
+    "hibrido + LLM": "Ollama indisponível"
+  },
+  "vencedor": null,
+  "explicacao": "nenhum método atende às restrições (eliminados: bm25, hibrido, tfidf_logreg)",
+  "erros_vencedor": [],
+  "parametros": {
+    "bm25": {
+      "k1": 2.0,
+      "b": 0.75,
+      "agregacao": "soma_top3",
+      "tau": 0.5342,
+      "minimo": 17.2,
+      "_ajuste": {
+        "cv_f1": 0.7394,
+        "segundos": 4.7,
+        "val_f1": 0.8306,
+        "val_far": 0.05,
+        "val_frr": 0.215,
+        "val_disparo": 0.0,
+        "restricoes_ok": true
+      }
+    },
+    "knn": {
+      "k": 7,
+      "visoes": "palavras+caracteres",
+      "sigma": 0.5939,
+      "_ajuste": {
+        "cv_f1": 0.7694,
+        "segundos": 25.7,
+        "val_f1": 0.2907,
+        "val_far": 0.05,
+        "val_frr": 0.78,
+        "val_disparo": 0.0,
+        "restricoes_ok": true
+      }
+    },
+    "tfidf_svm": {
+      "C": 0.5,
+      "visoes": "caracteres",
+      "calibrado": true,
+      "tau": 0.4667,
+      "_ajuste": {
+        "cv_f1": 0.8028,
+        "segundos": 15.1,
+        "val_f1": 0.8402,
+        "val_far": 0.05,
+        "val_frr": 0.21,
+        "val_disparo": 0.0,
+        "restricoes_ok": true
+      }
+    },
+    "tfidf_logreg": {
+      "C": 1,
+      "visoes": "palavras+caracteres",
+      "tau": 0.1293,
+      "_ajuste": {
+        "cv_f1": 0.8005,
+        "segundos": 65.7,
+        "val_f1": 0.8044,
+        "val_far": 0.05,
+        "val_frr": 0.225,
+        "val_disparo": 0.008,
+        "restricoes_ok": true
+      }
+    },
+    "hibrido": {
+      "pesos": {
+        "bm25_rel": 2.83174,
+        "bm25_top1": -0.10704,
+        "bm25_abs": 0.04551,
+        "lr_p": 4.45243,
+        "lr_top1": 0.32798,
+        "svm_p": 4.97961,
+        "svm_top1": -0.05835,
+        "votos": 0.16259,
+        "oov": -1.39963,
+        "oov_x_lr": 0.98721,
+        "oov_x_svm": 0.84393,
+        "oov_x_bm25": -3.09204,
+        "curta": 1.07321,
+        "bm25_max_abs": 0.7152,
+        "lr_max": -1.08392,
+        "svm_max": -0.95865,
+        "_intercepto": -7.38934
+      },
+      "tau_alto": 0.5649,
+      "tau_baixo": 0.2016,
+      "usar_llm": true,
+      "_ajuste": {
+        "amostras_cv": 897,
+        "negativos": 100,
+        "peso_negativos": 10.0,
+        "linhas": 9038,
+        "acerto_top1_cv": 0.7458,
+        "val_f1": 0.8501,
+        "val_far": 0.05,
+        "val_frr": 0.185,
+        "val_disparo": 0.0,
+        "val_zona_cinzenta": 0.148,
+        "restricoes_ok": true
+      }
+    }
+  }
+}

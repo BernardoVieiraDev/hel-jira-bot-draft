@@ -1,0 +1,70 @@
+{"texto": "GMS-1090 em triagem", "esperado": "cards_gms_gct", "tipo": "com_card"}
+{"texto": "no SD-1020 o aprovador recebe acesso negado", "esperado": "aprovador_sem_permissao", "tipo": "com_card"}
+{"texto": "meu IAC parou e acho que foi cancelado, mas ainda aparece aberto", "esperado": "iac_travado", "tipo": "vizinho_confundivel"}
+{"texto": "não precisa reprocessar, só fechar o card", "esperado": "concluir_card", "tipo": "vizinho_confundivel"}
+{"texto": "sailpont travou", "esperado": "acesso_sailpoint", "tipo": "erro_digitacao"}
+{"texto": "refazer a integração", "esperado": "reprocessamento", "tipo": "curta"}
+{"texto": "achei que estava travado mas o sistema cancelou meu card", "esperado": "cancelado_automaticamente", "tipo": "vizinho_confundivel"}
+{"texto": "SD-1060 esperando DBA", "esperado": "aprovacao_dba", "tipo": "com_card"}
+{"texto": "Meu diretor está como aprovador no card, mas quando abre não aparece a opção de aprovar, só de comentar; já tentou em outro navegador.", "esperado": "aprovador_sem_permissao", "tipo": "longa"}
+{"texto": "SD-1070 veio do sailpoint com erro", "esperado": "acesso_sailpoint", "tipo": "com_card"}
+{"texto": "como peço vale-transporte?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "SD-1010: a aprovadora está de licença", "esperado": "aprovador_ferias", "tipo": "com_card"}
+{"texto": "IAC parado", "esperado": "iac_travado", "tipo": "curta"}
+{"texto": "aprovação dá erro", "esperado": "aprovador_sem_permissao", "tipo": "curta"}
+{"texto": "SD-1050 cancelou sozinho", "esperado": "cancelado_automaticamente", "tipo": "com_card"}
+{"texto": "mudar o reporter", "esperado": "virar_reporter", "tipo": "curta"}
+{"texto": "o substituto definido nas férias do gestor não vê a aprovação", "esperado": "aprovador_sem_permissao", "tipo": "vizinho_confundivel"}
+{"texto": "o meu GMS não anda", "esperado": "cards_gms_gct", "tipo": "parafrase"}
+{"texto": "qual o horário do ônibus fretado?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "SD-1030 com erro de integração", "esperado": "reprocessamento", "tipo": "com_card"}
+{"texto": "meu gestor ta de feiras, troca o aprovador", "esperado": "aprovador_ferias", "tipo": "erro_digitacao"}
+{"texto": "licença do Confluence", "esperado": "acesso_jira_gdu", "tipo": "curta"}
+{"texto": "me coloca como reporter do SD-1120", "esperado": "virar_reporter", "tipo": "com_card"}
+{"texto": "o GBD está travado esperando o negócio aprovar", "esperado": "fluxo_gbd", "tipo": "vizinho_confundivel"}
+{"texto": "IAC-1040 sem andar", "esperado": "iac_travado", "tipo": "com_card"}
+{"texto": "reprocesar meu card", "esperado": "reprocessamento", "tipo": "erro_digitacao"}
+{"texto": "fechar o card", "esperado": "concluir_card", "tipo": "curta"}
+{"texto": "Minha demanda no fluxo GBD está esperando o aceite da área de negócio há dias e não sei quem é o responsável do produto.", "esperado": "fluxo_gbd", "tipo": "longa"}
+{"texto": "bom dia", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "Minha coordenadora saiu de férias e deixou meu pedido de acesso esperando a aprovação dela; dá para outra pessoa aprovar?", "esperado": "aprovador_ferias", "tipo": "longa"}
+{"texto": "o wifi está lento aqui", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "Meu líder aprovou o pedido de acesso à base de dados de vendas, mas ele está parado na etapa técnica há uma semana.", "esperado": "aprovacao_dba", "tipo": "longa"}
+{"texto": "o card está travado com falha de integração, roda de novo", "esperado": "reprocessamento", "tipo": "vizinho_confundivel"}
+{"texto": "o acesso ao banco foi aprovado no sailpoint mas está esperando o DBA", "esperado": "aprovacao_dba", "tipo": "vizinho_confundivel"}
+{"texto": "cancelado sem pedir", "esperado": "cancelado_automaticamente", "tipo": "curta"}
+{"texto": "sem aceso ao jira", "esperado": "acesso_jira_gdu", "tipo": "erro_digitacao"}
+{"texto": "obrigada!", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "dúvida no GCT", "esperado": "cards_gms_gct", "tipo": "curta"}
+{"texto": "aguardando o dab", "esperado": "aprovacao_dba", "tipo": "erro_digitacao"}
+{"texto": "o iac ta travadu", "esperado": "iac_travado", "tipo": "erro_digitacao"}
+{"texto": "quem vai almoçar agora?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "erro no sailpoint", "esperado": "acesso_sailpoint", "tipo": "curta"}
+{"texto": "O card foi aprovado mas deu erro na integração com o sistema de destino e o acesso não foi criado; precisa mandar de novo.", "esperado": "reprocessamento", "tipo": "longa"}
+{"texto": "GBD-1080 sem aprovação", "esperado": "fluxo_gbd", "tipo": "com_card"}
+{"texto": "não tenho acesso ao projeto no Jira", "esperado": "acesso_jira_gdu", "tipo": "parafrase"}
+{"texto": "Pedi um perfil pela ferramenta de gestão de acessos, foi aprovado, mas o acesso nunca chegou ao sistema.", "esperado": "acesso_sailpoint", "tipo": "longa"}
+{"texto": "vai ter bolo hoje?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "alguém sabe usar procv?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "o aprovador está certo, só o relator que precisa ser eu", "esperado": "virar_reporter", "tipo": "vizinho_confundivel"}
+{"texto": "Abri um card IAC na semana passada e ele continua no mesmo status desde a abertura, sem nenhum comentário; o que pode ter acontecido?", "esperado": "iac_travado", "tipo": "longa"}
+{"texto": "meu card foi cancelado automaticamnte", "esperado": "cancelado_automaticamente", "tipo": "erro_digitacao"}
+{"texto": "o aprovador não consegue aprovar porque está de férias, quem assume?", "esperado": "aprovador_ferias", "tipo": "vizinho_confundivel"}
+{"texto": "o pedido no sailpoint foi pro gestor errado", "esperado": "acesso_sailpoint", "tipo": "parafrase"}
+{"texto": "qual o ramal do financeiro?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "aprovação do GBD", "esperado": "fluxo_gbd", "tipo": "curta"}
+{"texto": "GDU-1100 sem retorno", "esperado": "acesso_jira_gdu", "tipo": "com_card"}
+{"texto": "O acesso que pedi já está funcionando, então pode fechar o card para ele não ficar aberto na fila.", "esperado": "concluir_card", "tipo": "longa"}
+{"texto": "aprovador viajando", "esperado": "aprovador_ferias", "tipo": "curta"}
+{"texto": "Preenchi todos os campos do card GCT, inclusive impacto e janela, mas ele não sai da triagem.", "esperado": "cards_gms_gct", "tipo": "longa"}
+{"texto": "o gdb ta parado", "esperado": "fluxo_gbd", "tipo": "erro_digitacao"}
+{"texto": "Entrei no time de governança e preciso comentar nos cards do projeto de riscos, mas o Jira diz que não tenho permissão.", "esperado": "acesso_jira_gdu", "tipo": "longa"}
+{"texto": "o reportr tem que ser eu", "esperado": "virar_reporter", "tipo": "erro_digitacao"}
+{"texto": "Meu pedido apareceu como cancelado hoje com um comentário automático, mas eu não pedi o cancelamento; por que isso acontece?", "esperado": "cancelado_automaticamente", "tipo": "longa"}
+{"texto": "a sala 5 está livre?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "acesso ao Oracle", "esperado": "aprovacao_dba", "tipo": "curta"}
+{"texto": "o lider nao consege aprova", "esperado": "aprovador_sem_permissao", "tipo": "erro_digitacao"}
+{"texto": "SD-1110 pode fechar", "esperado": "concluir_card", "tipo": "com_card"}
+{"texto": "Quem abriu o card foi meu colega, mas eu que acompanho; quero aparecer como relator para receber as notificações.", "esperado": "virar_reporter", "tipo": "longa"}
+{"texto": "o gtc ta parado", "esperado": "cards_gms_gct", "tipo": "erro_digitacao"}
+{"texto": "finalisa o card", "esperado": "concluir_card", "tipo": "erro_digitacao"}

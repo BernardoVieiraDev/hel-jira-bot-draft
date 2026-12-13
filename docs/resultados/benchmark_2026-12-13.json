@@ -1,0 +1,878 @@
+{
+  "info": {
+    "data": "2026-12-13",
+    "fluxos": "config/fluxos_itsm.json",
+    "dados": "dados/avaliacao/itsm_teste.jsonl",
+    "n_fluxos": 40,
+    "n_treino": 1223,
+    "n_itens": 400,
+    "n_escopo": 320,
+    "n_fora": 60,
+    "n_multi": 20,
+    "automacoes": [
+      "concluir_card",
+      "reprocessamento",
+      "virar_reporter"
+    ],
+    "maquina": "Linux x86_64, Python 3.10.12"
+  },
+  "resultados": {
+    "atual": {
+      "n": 400,
+      "n_escopo": 320,
+      "acuracia": 0.65,
+      "f1_macro": 0.6887512255546313,
+      "top3": 0.8875,
+      "far": 0.6166666666666667,
+      "frr": 0.140625,
+      "disparo_errado": 0.015,
+      "disparos_errados": 6,
+      "multi_top3": 0.85,
+      "multi_acerto": 1.0,
+      "ms_p50": 95.41266450014518,
+      "ms_p95": 278.144545199757,
+      "pct_llm": 0.0,
+      "por_tipo": {
+        "com_card": 0.625,
+        "curta": 0.825,
+        "erro_digitacao": 0.825,
+        "fora_escopo": 0.38333333333333336,
+        "longa": 0.425,
+        "multi": 1.0,
+        "parafrase": 0.6,
+        "vizinho_confundivel": 0.6666666666666666
+      },
+      "confusoes": [
+        [
+          "reabrir_chamado",
+          "concluir_card",
+          3
+        ],
+        [
+          "acesso_revogacao",
+          "acesso_solicitacao",
+          3
+        ],
+        [
+          "acesso_privilegiado",
+          "aprovacao_dba",
+          2
+        ],
+        [
+          "jira_projeto_board",
+          "acesso_jira_gdu",
+          2
+        ],
+        [
+          "cmdb_itens_configuracao",
+          "aprovacao_dba",
+          2
+        ],
+        [
+          "acesso_jira_gdu",
+          "aprovacao_dba",
+          1
+        ],
+        [
+          "equipamentos_hardware",
+          "aprovador_ferias",
+          1
+        ],
+        [
+          "mudanca_cab",
+          "auditoria_evidencias",
+          1
+        ],
+        [
+          "jira_relatorios_dashboards",
+          "acesso_jira_gdu",
+          1
+        ],
+        [
+          "aprovador_ferias",
+          "politica_excecao",
+          1
+        ]
+      ],
+      "f1_ic95": [
+        0.6152530213516191,
+        0.7245125448632668
+      ],
+      "far_ic95": [
+        0.5,
+        0.7420311645708036
+      ],
+      "treino_s": 3.0250002964749e-06
+    },
+    "tfidf_logreg": {
+      "n": 400,
+      "n_escopo": 320,
+      "acuracia": 0.646875,
+      "f1_macro": 0.7395781097986983,
+      "top3": 0.990625,
+      "far": 0.11666666666666667,
+      "frr": 0.303125,
+      "disparo_errado": 0.005,
+      "disparos_errados": 2,
+      "multi_top3": 1.0,
+      "multi_acerto": 0.95,
+      "ms_p50": 4.129976000058377,
+      "ms_p95": 6.19337345005988,
+      "pct_llm": 0.0,
+      "por_tipo": {
+        "com_card": 0.6,
+        "curta": 0.8,
+        "erro_digitacao": 0.875,
+        "fora_escopo": 0.8833333333333333,
+        "longa": 0.575,
+        "multi": 0.95,
+        "parafrase": 0.6,
+        "vizinho_confundivel": 0.55
+      },
+      "confusoes": [
+        [
+          "acesso_jira_gdu",
+          "jira_projeto_board",
+          2
+        ],
+        [
+          "acesso_revogacao",
+          "acesso_solicitacao",
+          2
+        ],
+        [
+          "politica_excecao",
+          "acesso_privilegiado",
+          1
+        ],
+        [
+          "lgpd_dados_pessoais",
+          "fornecedores_terceiros",
+          1
+        ],
+        [
+          "acesso_sailpoint",
+          "acesso_solicitacao",
+          1
+        ],
+        [
+          "aprovador_sem_permissao",
+          "aprovador_ferias",
+          1
+        ],
+        [
+          "cancelado_automaticamente",
+          "card_travado",
+          1
+        ],
+        [
+          "aprovador_ferias",
+          "licencas_software",
+          1
+        ],
+        [
+          "mudanca_emergencial",
+          "mudanca_cab",
+          1
+        ],
+        [
+          "cards_gms_gct",
+          "card_travado",
+          1
+        ]
+      ],
+      "f1_ic95": [
+        0.677176139254887,
+        0.7685517620149815
+      ],
+      "far_ic95": [
+        0.041068493150684934,
+        0.2037037037037037
+      ],
+      "treino_s": 1.7279061330000332
+    },
+    "tfidf_svm": {
+      "n": 400,
+      "n_escopo": 320,
+      "acuracia": 0.6375,
+      "f1_macro": 0.7416109625668452,
+      "top3": 0.984375,
+      "far": 0.15,
+      "frr": 0.334375,
+      "disparo_errado": 0.0025,
+      "disparos_errados": 1,
+      "multi_top3": 1.0,
+      "multi_acerto": 0.7,
+      "ms_p50": 5.172394000055647,
+      "ms_p95": 7.53291985024589,
+      "pct_llm": 0.0,
+      "por_tipo": {
+        "com_card": 0.65,
+        "curta": 0.825,
+        "erro_digitacao": 0.9,
+        "fora_escopo": 0.85,
+        "longa": 0.625,
+        "multi": 0.7,
+        "parafrase": 0.59,
+        "vizinho_confundivel": 0.4166666666666667
+      },
+      "confusoes": [
+        [
+          "acesso_jira_gdu",
+          "jira_projeto_board",
+          2
+        ],
+        [
+          "politica_excecao",
+          "acesso_privilegiado",
+          1
+        ],
+        [
+          "politica_excecao",
+          "lgpd_dados_pessoais",
+          1
+        ],
+        [
+          "acesso_revogacao",
+          "fornecedores_terceiros",
+          1
+        ],
+        [
+          "problema_causa_raiz",
+          "base_conhecimento",
+          1
+        ],
+        [
+          "mudanca_emergencial",
+          "mudanca_cab",
+          1
+        ],
+        [
+          "acesso_revogacao",
+          "acesso_privilegiado",
+          1
+        ],
+        [
+          "concluir_card",
+          "sla_prazo",
+          1
+        ]
+      ],
+      "f1_ic95": [
+        0.6774539836065995,
+        0.7707564746088785
+      ],
+      "far_ic95": [
+        0.06663934426229508,
+        0.25008333333333327
+      ],
+      "treino_s": 0.5013095969998176
+    },
+    "bm25": {
+      "n": 400,
+      "n_escopo": 320,
+      "acuracia": 0.715625,
+      "f1_macro": 0.7914090566296451,
+      "top3": 0.9625,
+      "far": 0.15,
+      "frr": 0.221875,
+      "disparo_errado": 0.0075,
+      "disparos_errados": 3,
+      "multi_top3": 1.0,
+      "multi_acerto": 0.7,
+      "ms_p50": 0.3164255003866856,
+      "ms_p95": 0.5871440496775905,
+      "pct_llm": 0.0,
+      "por_tipo": {
+        "com_card": 0.75,
+        "curta": 0.675,
+        "erro_digitacao": 0.7,
+        "fora_escopo": 0.85,
+        "longa": 0.825,
+        "multi": 0.7,
+        "parafrase": 0.74,
+        "vizinho_confundivel": 0.6166666666666667
+      },
+      "confusoes": [
+        [
+          "acesso_revogacao",
+          "acesso_solicitacao",
+          2
+        ],
+        [
+          "politica_excecao",
+          "acesso_privilegiado",
+          1
+        ],
+        [
+          "incidente_abertura",
+          "politica_excecao",
+          1
+        ],
+        [
+          "concluir_card",
+          "virar_reporter",
+          1
+        ],
+        [
+          "fornecedores_terceiros",
+          "acesso_revogacao",
+          1
+        ],
+        [
+          "acesso_revogacao",
+          "concluir_card",
+          1
+        ],
+        [
+          "card_travado",
+          "aprovacao_dba",
+          1
+        ],
+        [
+          "incidente_escalonamento",
+          "incidente_abertura",
+          1
+        ],
+        [
+          "janela_congelamento",
+          "mudanca_abertura",
+          1
+        ],
+        [
+          "mudanca_emergencial",
+          "mudanca_cab",
+          1
+        ]
+      ],
+      "f1_ic95": [
+        0.7349982608954606,
+        0.8206086403617658
+      ],
+      "far_ic95": [
+        0.06556486101211689,
+        0.24591351865051078
+      ],
+      "treino_s": 0.039346024000224133
+    },
+    "knn": {
+      "n": 400,
+      "n_escopo": 320,
+      "acuracia": 0.184375,
+      "f1_macro": 0.27876845376845366,
+      "top3": 0.9625,
+      "far": 0.03333333333333333,
+      "frr": 0.8,
+      "disparo_errado": 0.0,
+      "disparos_errados": 0,
+      "multi_top3": 1.0,
+      "multi_acerto": 0.2,
+      "ms_p50": 4.313821999858192,
+      "ms_p95": 5.745776950470827,
+      "pct_llm": 0.0,
+      "por_tipo": {
+        "com_card": 0.275,
+        "curta": 0.325,
+        "erro_digitacao": 0.275,
+        "fora_escopo": 0.9666666666666667,
+        "longa": 0.1,
+        "multi": 0.2,
+        "parafrase": 0.12,
+        "vizinho_confundivel": 0.13333333333333333
+      },
+      "confusoes": [
+        [
+          "problema_causa_raiz",
+          "base_conhecimento",
+          1
+        ],
+        [
+          "acesso_jira_gdu",
+          "jira_projeto_board",
+          1
+        ],
+        [
+          "transferir_fila",
+          "aprovacao_dba",
+          1
+        ],
+        [
+          "auditoria_evidencias",
+          "acesso_privilegiado",
+          1
+        ],
+        [
+          "reabrir_chamado",
+          "cancelado_automaticamente",
+          1
+        ]
+      ],
+      "f1_ic95": [
+        0.20965522671772674,
+        0.31139957191930867
+      ],
+      "far_ic95": [
+        0.0,
+        0.08622563718140928
+      ],
+      "treino_s": 0.12379062099989824
+    },
+    "hibrido H1": {
+      "n": 400,
+      "n_escopo": 320,
+      "acuracia": 0.646875,
+      "f1_macro": 0.743955354286237,
+      "top3": 0.965625,
+      "far": 0.1,
+      "frr": 0.31875,
+      "disparo_errado": 0.005,
+      "disparos_errados": 2,
+      "multi_top3": 1.0,
+      "multi_acerto": 0.8,
+      "ms_p50": 3.783198000292032,
+      "ms_p95": 5.770869700245385,
+      "pct_llm": 0.0,
+      "por_tipo": {
+        "com_card": 0.65,
+        "curta": 0.75,
+        "erro_digitacao": 0.8,
+        "fora_escopo": 0.9,
+        "longa": 0.625,
+        "multi": 0.8,
+        "parafrase": 0.62,
+        "vizinho_confundivel": 0.5333333333333333
+      },
+      "confusoes": [
+        [
+          "acesso_revogacao",
+          "acesso_solicitacao",
+          2
+        ],
+        [
+          "politica_excecao",
+          "acesso_privilegiado",
+          1
+        ],
+        [
+          "lgpd_dados_pessoais",
+          "fornecedores_terceiros",
+          1
+        ],
+        [
+          "acesso_sailpoint",
+          "acesso_solicitacao",
+          1
+        ],
+        [
+          "mudanca_emergencial",
+          "mudanca_cab",
+          1
+        ],
+        [
+          "cards_gms_gct",
+          "card_travado",
+          1
+        ],
+        [
+          "acesso_jira_gdu",
+          "jira_projeto_board",
+          1
+        ],
+        [
+          "jira_workflow_campos",
+          "reprocessamento",
+          1
+        ],
+        [
+          "fornecedores_terceiros",
+          "sla_prazo",
+          1
+        ],
+        [
+          "acesso_privilegiado",
+          "acesso_solicitacao",
+          1
+        ]
+      ],
+      "f1_ic95": [
+        0.6849521863540974,
+        0.7744823240563941
+      ],
+      "far_ic95": [
+        0.03389830508474576,
+        0.18334183673469387
+      ],
+      "treino_s": 1.2113791219999257
+    },
+    "hibrido H3": {
+      "n": 400,
+      "n_escopo": 320,
+      "acuracia": 0.61875,
+      "f1_macro": 0.7307191419691422,
+      "top3": 0.98125,
+      "far": 0.13333333333333333,
+      "frr": 0.36875,
+      "disparo_errado": 0.0025,
+      "disparos_errados": 1,
+      "multi_top3": 1.0,
+      "multi_acerto": 0.6,
+      "ms_p50": 4.992992000097729,
+      "ms_p95": 7.126678849817836,
+      "pct_llm": 0.0,
+      "por_tipo": {
+        "com_card": 0.65,
+        "curta": 0.75,
+        "erro_digitacao": 0.8,
+        "fora_escopo": 0.8666666666666667,
+        "longa": 0.625,
+        "multi": 0.6,
+        "parafrase": 0.59,
+        "vizinho_confundivel": 0.43333333333333335
+      },
+      "confusoes": [
+        [
+          "politica_excecao",
+          "acesso_privilegiado",
+          1
+        ],
+        [
+          "acesso_revogacao",
+          "acesso_solicitacao",
+          1
+        ],
+        [
+          "mudanca_emergencial",
+          "mudanca_cab",
+          1
+        ],
+        [
+          "acesso_jira_gdu",
+          "jira_projeto_board",
+          1
+        ]
+      ],
+      "f1_ic95": [
+        0.6706246114405461,
+        0.7573359008627214
+      ],
+      "far_ic95": [
+        0.05263157894736842,
+        0.22389582698751143
+      ],
+      "treino_s": 0.5867628650003098
+    }
+  },
+  "nao_avaliados": {
+    "hibrido H2": "Ollama indisponível",
+    "llm": "Ollama indisponível"
+  },
+  "vencedor": "knn",
+  "explicacao": "Eliminados por FAR > 5% ou disparo errado > 1%: bm25, hibrido H1, hibrido H3, tfidf_logreg, tfidf_svm. Maior F1-macro: knn (0.279). Empatados estatisticamente com ele (IC 95% se sobrepõem): knn. Desempate: menos LLM, depois menor latência p95, depois mais explicável -> knn.",
+  "erros_vencedor": [
+    {
+      "texto": "posso mandar arquivos do cliente pelo meu e-mail pessoal se o projeto precisar?",
+      "tipo": "vizinho_confundivel",
+      "esperados": [
+        "politica_excecao"
+      ],
+      "previsto": null,
+      "confianca": 0.3938019192255565,
+      "candidatos": [
+        "lgpd_dados_pessoais",
+        "politica_excecao",
+        "mudanca_abertura",
+        "jira_projeto_board",
+        "acesso_recertificacao"
+      ],
+      "usou_llm": false,
+      "ms": 4.042239999762387,
+      "zona": "",
+      "detalhe": "posso usar o Dropbox pessoal pra trocar arquivo com o cliente?"
+    },
+    {
+      "texto": "acabou a licença do meu Photoshop",
+      "tipo": "parafrase",
+      "esperados": [
+        "licencas_software"
+      ],
+      "previsto": null,
+      "confianca": 0.6376260956335003,
+      "candidatos": [
+        "licencas_software",
+        "acesso_jira_gdu",
+        "acesso_sailpoint",
+        "acesso_revogacao",
+        "aprovador_ferias"
+      ],
+      "usou_llm": false,
+      "ms": 3.794508999817481,
+      "zona": "",
+      "detalhe": "a licença do Photoshop expirou"
+    },
+    {
+      "texto": "precisamos de uma investigação profunda sobre as falhas repetidas do servidor",
+      "tipo": "parafrase",
+      "esperados": [
+        "problema_causa_raiz"
+      ],
+      "previsto": null,
+      "confianca": 0.3796294444746819,
+      "candidatos": [
+        "problema_causa_raiz",
+        "mudanca_abertura",
+        "acesso_jira_gdu",
+        "auditoria_evidencias",
+        "acesso_privilegiado"
+      ],
+      "usou_llm": false,
+      "ms": 4.0446539996992215,
+      "zona": "",
+      "detalhe": "dúvida sobre gmud"
+    },
+    {
+      "texto": "como descubro o responsável do produto para aprovar a demanda GBD?",
+      "tipo": "parafrase",
+      "esperados": [
+        "fluxo_gbd"
+      ],
+      "previsto": null,
+      "confianca": 0.46884376119601,
+      "candidatos": [
+        "fluxo_gbd",
+        "transferir_fila",
+        "cards_gms_gct",
+        "jira_relatorios_dashboards",
+        "jira_projeto_board"
+      ],
+      "usou_llm": false,
+      "ms": 3.6850719998255954,
+      "zona": "",
+      "detalhe": "como mudo o responsável de negócio vinculado ao produto no gbd?"
+    },
+    {
+      "texto": "o gmss-88 nao anda",
+      "tipo": "erro_digitacao",
+      "esperados": [
+        "cards_gms_gct"
+      ],
+      "previsto": null,
+      "confianca": 0.36579957486698145,
+      "candidatos": [
+        "cards_gms_gct",
+        "aprovacao_dba",
+        "sla_prazo",
+        "virar_reporter",
+        "fluxo_gbd"
+      ],
+      "usou_llm": false,
+      "ms": 5.915914999604865,
+      "zona": "",
+      "detalhe": "meu card de banco não anda, está parado na fila técnica"
+    },
+    {
+      "texto": "mudar quem aprova o SD-4590, o titular está afastado",
+      "tipo": "com_card",
+      "esperados": [
+        "aprovador_ferias"
+      ],
+      "previsto": null,
+      "confianca": 0.3673354869739352,
+      "candidatos": [
+        "aprovador_ferias",
+        "lgpd_dados_pessoais",
+        "virar_reporter",
+        "politica_excecao",
+        "base_conhecimento"
+      ],
+      "usou_llm": false,
+      "ms": 3.411523000067973,
+      "zona": "",
+      "detalhe": "quem aprova enquanto meu chefe está afastado?"
+    },
+    {
+      "texto": "o SD-6120 foi aberto pra me dar perfil no BI, era esse o formulário?",
+      "tipo": "com_card",
+      "esperados": [
+        "acesso_solicitacao"
+      ],
+      "previsto": null,
+      "confianca": 0.35232568087512667,
+      "candidatos": [
+        "acesso_solicitacao",
+        "virar_reporter",
+        "sla_prazo",
+        "concluir_card",
+        "reabrir_chamado"
+      ],
+      "usou_llm": false,
+      "ms": 3.5899819995393045,
+      "zona": "",
+      "detalhe": "abri o SD-5512 pedindo acesso ao Tableau, era esse o caminho certo?"
+    },
+    {
+      "texto": "acordei com meu pedido marcado como cancelado, eu não fiz isso",
+      "tipo": "parafrase",
+      "esperados": [
+        "cancelado_automaticamente"
+      ],
+      "previsto": null,
+      "confianca": 1.0,
+      "candidatos": [
+        "cancelado_automaticamente",
+        "reabrir_chamado",
+        "segregacao_funcoes",
+        "acesso_sailpoint",
+        "sla_prazo"
+      ],
+      "usou_llm": false,
+      "ms": 3.9046490001055645,
+      "zona": "",
+      "detalhe": "meu card foi cancelado sem eu pedir"
+    },
+    {
+      "texto": "remover os aceso do joão que mudou de area",
+      "tipo": "erro_digitacao",
+      "esperados": [
+        "acesso_revogacao"
+      ],
+      "previsto": null,
+      "confianca": 0.6575814939826379,
+      "candidatos": [
+        "acesso_revogacao",
+        "jira_workflow_campos",
+        "segregacao_funcoes",
+        "acesso_solicitacao",
+        "acesso_sailpoint"
+      ],
+      "usou_llm": false,
+      "ms": 4.199263000373321,
+      "zona": "",
+      "detalhe": "como tiro o acesso de quem mudou de área?"
+    },
+    {
+      "texto": "Marcaram meu chamado como resolvido na sexta à noite, mas o acesso que pedi não funciona e o sistema continua dizendo que não tenho permissão; prefiro que o mesmo chamado volte a ser tratado do que abrir outro.",
+      "tipo": "longa",
+      "esperados": [
+        "reabrir_chamado"
+      ],
+      "previsto": null,
+      "confianca": 0.6054515554615888,
+      "candidatos": [
+        "reabrir_chamado",
+        "transferir_fila",
+        "acesso_jira_gdu",
+        "concluir_card",
+        "segregacao_funcoes"
+      ],
+      "usou_llm": false,
+      "ms": 4.837408000639698,
+      "zona": "",
+      "detalhe": "Ontem à noite meu chamado de acesso foi marcado como resolvido, mas o perfil não foi criado e continuo sem conseguir entrar no sistema; preciso que reabram em vez de eu abrir outro e perder a fila."
+    }
+  ],
+  "parametros": {
+    "bm25": {
+      "k1": 2.0,
+      "b": 0.75,
+      "agregacao": "soma_top3",
+      "tau": 0.5342,
+      "minimo": 17.2,
+      "_ajuste": {
+        "cv_f1": 0.7394,
+        "segundos": 4.7,
+        "val_f1": 0.8306,
+        "val_far": 0.05,
+        "val_frr": 0.215,
+        "val_disparo": 0.0,
+        "restricoes_ok": true
+      }
+    },
+    "knn": {
+      "k": 7,
+      "visoes": "palavras+caracteres",
+      "sigma": 0.5939,
+      "_ajuste": {
+        "cv_f1": 0.7694,
+        "segundos": 25.7,
+        "val_f1": 0.2907,
+        "val_far": 0.05,
+        "val_frr": 0.78,
+        "val_disparo": 0.0,
+        "restricoes_ok": true
+      }
+    },
+    "tfidf_svm": {
+      "C": 0.5,
+      "visoes": "caracteres",
+      "calibrado": true,
+      "tau": 0.4667,
+      "_ajuste": {
+        "cv_f1": 0.8028,
+        "segundos": 15.1,
+        "val_f1": 0.8402,
+        "val_far": 0.05,
+        "val_frr": 0.21,
+        "val_disparo": 0.0,
+        "restricoes_ok": true
+      }
+    },
+    "tfidf_logreg": {
+      "C": 1,
+      "visoes": "palavras+caracteres",
+      "tau": 0.1293,
+      "_ajuste": {
+        "cv_f1": 0.8005,
+        "segundos": 65.7,
+        "val_f1": 0.8044,
+        "val_far": 0.05,
+        "val_frr": 0.225,
+        "val_disparo": 0.008,
+        "restricoes_ok": true
+      }
+    },
+    "hibrido": {
+      "modelo_a": "tfidf_svm",
+      "w": 0.5,
+      "fusao": "prob_bm25",
+      "tau_alto": 0.7165,
+      "tau_baixo": 0.6594,
+      "usar_llm": true,
+      "_ajuste": {
+        "variante": "H3",
+        "variantes": {
+          "H1": {
+            "modelo_a": "tfidf_logreg",
+            "w": 0.3,
+            "fusao": "prob_bm25",
+            "tau_alto": 0.7345,
+            "tau_baixo": 0.7232,
+            "_val": {
+              "val_f1": 0.8128,
+              "val_far": 0.05,
+              "val_frr": 0.255,
+              "val_disparo": 0.0,
+              "val_zona_cinzenta": 0.144,
+              "restricoes_ok": true
+            }
+          },
+          "H3": {
+            "modelo_a": "tfidf_svm",
+            "w": 0.5,
+            "fusao": "prob_bm25",
+            "tau_alto": 0.7165,
+            "tau_baixo": 0.6594,
+            "_val": {
+              "val_f1": 0.8262,
+              "val_far": 0.05,
+              "val_frr": 0.245,
+              "val_disparo": 0.0,
+              "val_zona_cinzenta": 0.148,
+              "restricoes_ok": true
+            }
+          }
+        },
+        "obs": "H2 = esta configuração com LLM_ATIVO=1 (o LLM só age na zona cinzenta)."
+      }
+    }
+  }
+}

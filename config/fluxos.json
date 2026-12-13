@@ -1,0 +1,265 @@
+[
+  {
+    "id": "aprovador_ferias",
+    "titulo": "Aprovador de férias ou ausente",
+    "palavras": [
+      "aprovador esta de ferias",
+      "gestor esta de ferias",
+      "coordenador esta de ferias",
+      "alterar o aprovador",
+      "alteracao do aprovador",
+      "trocar aprovador",
+      "substituto nao esta conseguindo aprovar"
+    ],
+    "exemplos": [
+      "meu gestor esta de ferias como alterar o aprovador",
+      "aprovador saiu de ferias preciso trocar quem aprova",
+      "como outra pessoa aprova quando o lider esta de ferias",
+      "preciso direcionar o card para o substituto aprovar"
+    ],
+    "resposta": "Quando o aprovador titular está de férias, a delegação deve ser feita diretamente no painel de acessos pelo próprio gestor antes da ausência ou solicitada via chamado de alteração de aprovador informando o número do card (ex.: SD-1234) e a matrícula do substituto.",
+    "automacao": {
+      "webhook_url": "",
+      "token_env": "TOKEN_APROVADOR_FERIAS",
+      "modo": "admin",
+      "pergunta": "Quer que eu troque o aprovador do {card} para a matrícula {matricula}?",
+      "parametros": [
+        {
+          "nome": "card",
+          "rotulo": "Chave do card",
+          "tipo": "card",
+          "projetos": [
+            "SD"
+          ]
+        },
+        {
+          "nome": "matricula",
+          "rotulo": "Matrícula do substituto",
+          "tipo": "numero",
+          "regex": "matr[ií]cula\\D{0,3}(\\d+)",
+          "ajuda": "Só os números da matrícula."
+        },
+        {
+          "nome": "retorno",
+          "rotulo": "Volta das férias em",
+          "tipo": "data",
+          "obrigatorio": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "aprovador_sem_permissao",
+    "titulo": "Aprovador não vê o card ou não consegue aprovar",
+    "palavras": [
+      "nao tem permissao pra transacionar",
+      "nao consegue aprovar",
+      "nao ve o botao",
+      "nao aparece o botao de aprovar",
+      "erro ao aprovar"
+    ],
+    "exemplos": [
+      "aprovador abriu o card mas nao aparece o botao de aprovar",
+      "gestor informou que nao tem permissao para aprovar o card",
+      "o aprovador aparece no card mas da erro ao aprovar",
+      "meu lider nao consegue visualizar nem aprovar a solicitacao"
+    ],
+    "resposta": "Se o aprovador já consta no card mas não vê o botão de aprovação ou recebe erro de permissão, peça para ele validar se está logado com a conta corporativa correta no Jira e se possui licença ativa no projeto. Caso persista, informe a chave do card aqui para ajuste de permissão na fila."
+  },
+  {
+    "id": "reprocessamento",
+    "titulo": "Reprocessamento de card ou integração",
+    "palavras": [
+      "reprocessar",
+      "reprocessamento"
+    ],
+    "exemplos": [
+      "preciso reprocessar esse card que travou",
+      "tem como mandar reprocessar a integracao",
+      "card nao andou precisa reprocessar"
+    ],
+    "resposta": "Para solicitar o reprocessamento de um card parado na integração, informe a chave completa do chamado e confirme se todas as aprovações obrigatórias já foram concluídas.",
+    "automacao": {
+      "webhook_url": "https://api-private.atlassian.com/automation/webhooks/jira/a/cc224085-da10-4a18-b930-35ba892dcb7d/01a26725-8981-7d60-9add-8b365a7b0306",
+      "token_env": "TOKEN_REPROCESSAMENTO",
+      "modo": "perguntar",
+      "pergunta": "Quer que eu peça o reprocessamento de {cards}?",
+      "parametros": [
+        {
+          "nome": "card",
+          "rotulo": "Chave do card",
+          "tipo": "card"
+        },
+        {
+          "nome": "motivo",
+          "rotulo": "Motivo (opcional)",
+          "tipo": "texto_longo",
+          "obrigatorio": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "iac_travado",
+    "titulo": "Card IAC travado ou com erro",
+    "palavras": [
+      "iac-",
+      "iac travado"
+    ],
+    "exemplos": [
+      "meu card iac esta travado no mesmo status",
+      "abri um iac mas nao avancou no fluxo",
+      "preciso de ajuda com um card de iac parado"
+    ],
+    "resposta": "Identifiquei que sua dúvida envolve um card da fila IAC. Verifique na aba de histórico do Jira se houve alguma falha de automação no último status e envie a chave do card (IAC-XXXX) caso precise de destravamento manual."
+  },
+  {
+    "id": "cancelado_automaticamente",
+    "titulo": "Card cancelado automaticamente",
+    "palavras": [
+      "cancelado automaticamente",
+      "cancelou sozinho",
+      "cancelamento automatico"
+    ],
+    "exemplos": [
+      "meu card foi cancelado automaticamente sem eu mexer",
+      "por que a solicitacao entrou como cancelada automaticamente",
+      "o chamado fechou sozinho por cancelamento automatico"
+    ],
+    "resposta": "Cards são cancelados automaticamente quando expiram o prazo de aprovação pendente ou quando uma validação prévia de dados falha na abertura. Confira o último comentário automático no card para ver o motivo exato; se ainda precisar do acesso, será necessário abrir uma nova solicitação."
+  },
+  {
+    "id": "aprovacao_dba",
+    "titulo": "Aprovação ou retorno de DBA",
+    "palavras": [
+      "aguardando um dba",
+      "aguardando dba",
+      "aprovacao de dba",
+      "acesso a bancos de dados",
+      "acesso ao banco de dados"
+    ],
+    "exemplos": [
+      "card aprovado pelo lider mas parado aguardando dba",
+      "abri solicitacao de acesso a banco de dados e nao tive retorno",
+      "preciso que um dba aprove meu card de acesso"
+    ],
+    "resposta": "Solicitações de acesso a banco de dados passam primeiro pela aprovação do líder direto e depois seguem para a fila técnica de DBA. Se a aprovação do líder já foi concluída há mais de 24 horas úteis, informe o número do card SD para priorização."
+  },
+  {
+    "id": "acesso_sailpoint",
+    "titulo": "Solicitação de acesso via SailPoint",
+    "palavras": [
+      "sailpoint",
+      "gestao de acessos"
+    ],
+    "exemplos": [
+      "abri solicitacao de acesso no sailpoint e caiu pro gestor errado",
+      "duvida sobre aprovacao de acesso no sailpoint",
+      "como funciona o fluxo de aprovacao do sailpoint"
+    ],
+    "resposta": "Fluxos originados no SailPoint seguem a hierarquia cadastrada na Gestão de Acessos. Caso o aprovador esteja desatualizado ou o card precise de redirecionamento, informe o número do card SD e o perfil solicitado."
+  },
+  {
+    "id": "fluxo_gbd",
+    "titulo": "Aprovação de negócio e fluxo GBD",
+    "palavras": [
+      "gbd-",
+      "awaiting business approval",
+      "fluxo de aprovacao de gbd"
+    ],
+    "exemplos": [
+      "preciso de ajuda com o fluxo de aprovacao de gbd",
+      "card gbd parado em awaiting business approval",
+      "quem aprova o card de gbd nessa etapa"
+    ],
+    "resposta": "No fluxo GBD, o status 'Awaiting Business Approval' aguarda o aceite do responsável de negócio vinculado ao produto. Verifique no campo 'Aprovadores' do card quem está pendente e envie a chave GBD-XXXX se precisar de suporte."
+  },
+  {
+    "id": "cards_gms_gct",
+    "titulo": "Dúvidas em cards GMS ou GCT",
+    "palavras": [
+      "gms-",
+      "gct-"
+    ],
+    "exemplos": [
+      "preciso de ajuda com o andamento de um card gms",
+      "meu chamado gct esta parado aguardando aprovacao",
+      "como destravar uma solicitacao gct ou gms"
+    ],
+    "resposta": "Para demandas das filas GMS e GCT, certifique-se de que todos os campos obrigatórios de impacto e janela de execução estão preenchidos. Caso o card esteja parado sem movimentação, informe a chave completa aqui."
+  },
+  {
+    "id": "acesso_jira_gdu",
+    "titulo": "Acesso ao Jira ou demandas GDU",
+    "palavras": [
+      "gdu-",
+      "acesso ao jira",
+      "permissao no jira"
+    ],
+    "exemplos": [
+      "fiz solicitacao de acesso ao jira e preciso de ajuda",
+      "abri um card gdu e quero saber o status",
+      "estou sem acesso para abrir card no jira"
+    ],
+    "resposta": "Para problemas de acesso ao Jira ou acompanhamento de demandas GDU, informe seu e-mail corporativo, o projeto que precisa acessar e o número do card aberto (se já houver)."
+  },
+  {
+    "id": "concluir_card",
+    "titulo": "Concluir card",
+    "palavras": [
+      "concluir o card",
+      "concluir card",
+      "finalizar o card",
+      "fechar o card",
+      "encerrar o card",
+      "mover para done",
+      "marcar como concluido"
+    ],
+    "exemplos": [
+      "pode concluir o card para mim",
+      "preciso fechar esse card",
+      "quero encerrar o chamado que ja foi resolvido"
+    ],
+    "resposta": "Vou pedir a conclusão do card. Como isso encerra o card, um administrador precisa aprovar antes.",
+    "automacao": {
+      "webhook_url": "https://api-private.atlassian.com/automation/webhooks/jira/a/cc224085-da10-4a18-b930-35ba892dcb7d/01a26a94-5dcf-7fb8-b247-b3510bbef542",
+      "token_env": "TOKEN_CONCLUIR_CARD",
+      "modo": "admin",
+      "parametros": [
+        {
+          "nome": "card",
+          "rotulo": "Chave do card",
+          "tipo": "card"
+        }
+      ]
+    }
+  },
+  {
+    "id": "virar_reporter",
+    "titulo": "Definir você como reporter",
+    "palavras": [
+      "reporter",
+      "relator do card",
+      "me coloca como relator",
+      "me colocar como relator"
+    ],
+    "exemplos": [
+      "quero ser o reporter desse card",
+      "me coloca como relator do card",
+      "troca o reporter para mim"
+    ],
+    "resposta": "Vou colocar você como reporter (relator) do card.",
+    "automacao": {
+      "webhook_url": "https://api-private.atlassian.com/automation/webhooks/jira/a/cc224085-da10-4a18-b930-35ba892dcb7d/01a26a96-22e3-7f08-acfd-5f3c7f64c8a2",
+      "token_env": "TOKEN_VIRAR_REPORTER",
+      "modo": "automatico",
+      "parametros": [
+        {
+          "nome": "card",
+          "rotulo": "Chave do card",
+          "tipo": "card"
+        }
+      ]
+    }
+  }
+]

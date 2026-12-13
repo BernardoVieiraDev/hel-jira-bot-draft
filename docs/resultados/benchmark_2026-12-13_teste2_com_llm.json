@@ -1,0 +1,701 @@
+{
+  "info": {
+    "data": "2026-12-13",
+    "fluxos": "config\\fluxos_itsm.json",
+    "dados": "dados\\avaliacao\\itsm_teste2.jsonl",
+    "n_fluxos": 40,
+    "n_treino": 1223,
+    "n_itens": 210,
+    "n_escopo": 160,
+    "n_fora": 40,
+    "n_multi": 10,
+    "automacoes": [
+      "concluir_card",
+      "reprocessamento",
+      "virar_reporter"
+    ],
+    "maquina": "Windows AMD64, Python 3.13.1",
+    "llm": {
+      "host": "http://localhost:11434",
+      "modelo": "gemma4:12b",
+      "timeout": 60,
+      "estatisticas": {
+        "desempate": {
+          "chamadas": 60,
+          "ok": 60,
+          "falhas": 0,
+          "cache": 0,
+          "ms": 1132773.227100006
+        }
+      }
+    }
+  },
+  "resultados": {
+    "bm25": {
+      "n": 210,
+      "n_escopo": 160,
+      "acuracia": 0.71875,
+      "f1_macro": 0.7869444444444447,
+      "top3": 0.94375,
+      "far": 0.125,
+      "frr": 0.21875,
+      "disparo_errado": 0.009523809523809525,
+      "disparos_errados": 2,
+      "multi_top3": 1.0,
+      "multi_acerto": 0.6,
+      "ms_p50": 0.2602000004117144,
+      "ms_p95": 0.43790500094473833,
+      "pct_llm": 0.0,
+      "por_tipo": {
+        "com_card": 0.7777777777777778,
+        "curta": 0.8571428571428571,
+        "erro_digitacao": 0.6666666666666666,
+        "fora_escopo": 0.875,
+        "longa": 0.0,
+        "multi": 0.6,
+        "parafrase": 0.75,
+        "vizinho_confundivel": 0.5357142857142857
+      },
+      "confusoes": [
+        [
+          "acesso_sailpoint",
+          "card_travado",
+          1
+        ],
+        [
+          "acesso_solicitacao",
+          "acesso_jira_gdu",
+          1
+        ],
+        [
+          "card_travado",
+          "reprocessamento",
+          1
+        ],
+        [
+          "incidente_escalonamento",
+          "incidente_abertura",
+          1
+        ],
+        [
+          "jira_workflow_campos",
+          "card_travado",
+          1
+        ],
+        [
+          "cancelado_automaticamente",
+          "sla_prazo",
+          1
+        ],
+        [
+          "janela_congelamento",
+          "mudanca_abertura",
+          1
+        ],
+        [
+          "problema_causa_raiz",
+          "incidente_abertura",
+          1
+        ],
+        [
+          "acesso_jira_gdu",
+          "concluir_card",
+          1
+        ],
+        [
+          "acesso_revogacao",
+          "acesso_solicitacao",
+          1
+        ]
+      ],
+      "f1_ic95": [
+        0.6875063825063826,
+        0.8279508373570874
+      ],
+      "far_ic95": [
+        0.030280748663101605,
+        0.23257751937984494
+      ],
+      "treino_s": 0.04310470000200439
+    },
+    "bm25 + LLM": {
+      "n": 210,
+      "n_escopo": 160,
+      "acuracia": 0.73125,
+      "f1_macro": 0.7908333333333336,
+      "top3": 0.94375,
+      "far": 0.125,
+      "frr": 0.19375,
+      "disparo_errado": 0.009523809523809525,
+      "disparos_errados": 2,
+      "multi_top3": 1.0,
+      "multi_acerto": 0.6,
+      "ms_p50": 0.5341500000213273,
+      "ms_p95": 17918.425275002846,
+      "pct_llm": 0.10476190476190476,
+      "por_tipo": {
+        "com_card": 0.8055555555555556,
+        "curta": 0.8571428571428571,
+        "erro_digitacao": 0.6666666666666666,
+        "fora_escopo": 0.875,
+        "longa": 0.0,
+        "multi": 0.6,
+        "parafrase": 0.775,
+        "vizinho_confundivel": 0.5357142857142857
+      },
+      "confusoes": [
+        [
+          "fluxo_gbd",
+          "aprovador_ferias",
+          1
+        ],
+        [
+          "acesso_sailpoint",
+          "card_travado",
+          1
+        ],
+        [
+          "acesso_solicitacao",
+          "acesso_jira_gdu",
+          1
+        ],
+        [
+          "card_travado",
+          "reprocessamento",
+          1
+        ],
+        [
+          "incidente_escalonamento",
+          "incidente_abertura",
+          1
+        ],
+        [
+          "jira_workflow_campos",
+          "card_travado",
+          1
+        ],
+        [
+          "cancelado_automaticamente",
+          "sla_prazo",
+          1
+        ],
+        [
+          "janela_congelamento",
+          "mudanca_abertura",
+          1
+        ],
+        [
+          "problema_causa_raiz",
+          "incidente_abertura",
+          1
+        ],
+        [
+          "acesso_jira_gdu",
+          "concluir_card",
+          1
+        ]
+      ],
+      "f1_ic95": [
+        0.6918390447379418,
+        0.832208365250161
+      ],
+      "far_ic95": [
+        0.030280748663101605,
+        0.23257751937984494
+      ],
+      "treino_s": 0.04318989999956102,
+      "llm_chamadas": 22,
+      "llm_falhas": 0
+    },
+    "hibrido": {
+      "n": 210,
+      "n_escopo": 160,
+      "acuracia": 0.64375,
+      "f1_macro": 0.7143055555555556,
+      "top3": 0.96875,
+      "far": 0.05,
+      "frr": 0.29375,
+      "disparo_errado": 0.009523809523809525,
+      "disparos_errados": 2,
+      "multi_top3": 1.0,
+      "multi_acerto": 0.9,
+      "ms_p50": 9.32085000022198,
+      "ms_p95": 12.238195000645648,
+      "pct_llm": 0.0,
+      "por_tipo": {
+        "com_card": 0.6666666666666666,
+        "curta": 0.7857142857142857,
+        "erro_digitacao": 0.7407407407407407,
+        "fora_escopo": 0.95,
+        "longa": 0.0,
+        "multi": 0.9,
+        "parafrase": 0.65,
+        "vizinho_confundivel": 0.39285714285714285
+      },
+      "confusoes": [
+        [
+          "risco_ti",
+          "politica_excecao",
+          1
+        ],
+        [
+          "acesso_solicitacao",
+          "acesso_jira_gdu",
+          1
+        ],
+        [
+          "acesso_solicitacao",
+          "acesso_privilegiado",
+          1
+        ],
+        [
+          "segregacao_funcoes",
+          "auditoria_evidencias",
+          1
+        ],
+        [
+          "card_travado",
+          "reprocessamento",
+          1
+        ],
+        [
+          "reabrir_chamado",
+          "concluir_card",
+          1
+        ],
+        [
+          "problema_causa_raiz",
+          "incidente_abertura",
+          1
+        ],
+        [
+          "mudanca_emergencial",
+          "janela_congelamento",
+          1
+        ],
+        [
+          "acesso_revogacao",
+          "senha_desbloqueio",
+          1
+        ],
+        [
+          "politica_excecao",
+          "senha_desbloqueio",
+          1
+        ]
+      ],
+      "f1_ic95": [
+        0.6093932687682689,
+        0.7548374913699993
+      ],
+      "far_ic95": [
+        0.0,
+        0.12826086956521732
+      ],
+      "treino_s": 4.44951520000177
+    },
+    "hibrido + LLM": {
+      "n": 210,
+      "n_escopo": 160,
+      "acuracia": 0.81875,
+      "f1_macro": 0.8457142857142859,
+      "top3": 0.96875,
+      "far": 0.05,
+      "frr": 0.0875,
+      "disparo_errado": 0.009523809523809525,
+      "disparos_errados": 2,
+      "multi_top3": 1.0,
+      "multi_acerto": 1.0,
+      "ms_p50": 15.0828999994701,
+      "ms_p95": 19509.02356500046,
+      "pct_llm": 0.18095238095238095,
+      "por_tipo": {
+        "com_card": 0.8055555555555556,
+        "curta": 0.8571428571428571,
+        "erro_digitacao": 0.8888888888888888,
+        "fora_escopo": 0.95,
+        "longa": 1.0,
+        "multi": 1.0,
+        "parafrase": 0.9,
+        "vizinho_confundivel": 0.6071428571428571
+      },
+      "confusoes": [
+        [
+          "risco_ti",
+          "politica_excecao",
+          1
+        ],
+        [
+          "acesso_solicitacao",
+          "acesso_jira_gdu",
+          1
+        ],
+        [
+          "acesso_solicitacao",
+          "acesso_privilegiado",
+          1
+        ],
+        [
+          "reprocessamento",
+          "card_travado",
+          1
+        ],
+        [
+          "segregacao_funcoes",
+          "auditoria_evidencias",
+          1
+        ],
+        [
+          "card_travado",
+          "reprocessamento",
+          1
+        ],
+        [
+          "incidente_escalonamento",
+          "incidente_abertura",
+          1
+        ],
+        [
+          "mudanca_abertura",
+          "risco_ti",
+          1
+        ],
+        [
+          "mudanca_cab",
+          "janela_congelamento",
+          1
+        ],
+        [
+          "reabrir_chamado",
+          "concluir_card",
+          1
+        ]
+      ],
+      "f1_ic95": [
+        0.7615291502819078,
+        0.8859145148973084
+      ],
+      "far_ic95": [
+        0.0,
+        0.12826086956521732
+      ],
+      "treino_s": 1.9744246999980533,
+      "llm_chamadas": 38,
+      "llm_falhas": 0
+    }
+  },
+  "nao_avaliados": {},
+  "vencedor": "hibrido + LLM",
+  "explicacao": "Eliminados por FAR > 5% ou disparo errado > 1%: bm25, bm25 + LLM. Maior F1-macro: hibrido + LLM (0.846). Empatados estatisticamente com ele (IC 95% se sobrepõem): hibrido + LLM. Desempate: menos LLM, depois menor latência p95, depois mais explicável -> hibrido + LLM.",
+  "erros_vencedor": [
+    {
+      "texto": "a planilha de escala do plantão de vendas foi atualizada?",
+      "tipo": "fora_escopo",
+      "esperados": [],
+      "previsto": "incidente_escalonamento",
+      "confianca": 0.6579144786256715,
+      "candidatos": [
+        "incidente_escalonamento",
+        "incidente_abertura",
+        "mudanca_cab",
+        "cancelado_automaticamente",
+        "reabrir_chamado"
+      ],
+      "usou_llm": false,
+      "ms": 12.708599999314174,
+      "zona": "alta",
+      "detalhe": "escala pro N3 urgente",
+      "etapa": "modelo"
+    },
+    {
+      "texto": "o storage antigo perde garantia mês que vem, onde formalizo isso como ameaça?",
+      "tipo": "parafrase",
+      "esperados": [
+        "risco_ti"
+      ],
+      "previsto": null,
+      "confianca": 0.04783262427996261,
+      "candidatos": [
+        "base_conhecimento",
+        "acesso_revogacao",
+        "licencas_software",
+        "incidente_escalonamento",
+        "cmdb_itens_configuracao"
+      ],
+      "usou_llm": false,
+      "ms": 26.054400001157774,
+      "zona": "baixa",
+      "detalhe": "atualizar artigo antigo",
+      "etapa": "nenhuma"
+    },
+    {
+      "texto": "queria que ninguém conseguisse abrir chamado sem informar o centro de custo",
+      "tipo": "parafrase",
+      "esperados": [
+        "jira_workflow_campos"
+      ],
+      "previsto": null,
+      "confianca": 0.06070046909821373,
+      "candidatos": [
+        "reabrir_chamado",
+        "sla_prazo",
+        "transferir_fila",
+        "incidente_abertura",
+        "jira_workflow_campos"
+      ],
+      "usou_llm": false,
+      "ms": 9.108799997193273,
+      "zona": "baixa",
+      "detalhe": "reabertura de chamado",
+      "etapa": "nenhuma"
+    },
+    {
+      "texto": "mandaram meu tíquete pro N1 erado, era pro time de infra",
+      "tipo": "erro_digitacao",
+      "esperados": [
+        "transferir_fila"
+      ],
+      "previsto": null,
+      "confianca": 0.08766384372703692,
+      "candidatos": [
+        "transferir_fila",
+        "jira_projeto_board",
+        "acesso_solicitacao",
+        "reabrir_chamado",
+        "sla_prazo"
+      ],
+      "usou_llm": false,
+      "ms": 13.091400000121212,
+      "zona": "baixa",
+      "detalhe": "passar o chamado do N1 para o N2",
+      "etapa": "nenhuma"
+    },
+    {
+      "texto": "não quero reprocessar nada, só que o card mude de etapa",
+      "tipo": "vizinho_confundivel",
+      "esperados": [
+        "card_travado"
+      ],
+      "previsto": "reprocessamento",
+      "confianca": 0.7723414216011687,
+      "candidatos": [
+        "reprocessamento",
+        "card_travado",
+        "virar_reporter",
+        "concluir_card",
+        "fluxo_gbd"
+      ],
+      "usou_llm": false,
+      "ms": 36.615000000892906,
+      "zona": "alta",
+      "detalhe": "card nao andou precisa reprocessar",
+      "etapa": "modelo"
+    },
+    {
+      "texto": "o auditor quer ver como tratamos quem tem cadastrar e aprovar ao mesmo tempo",
+      "tipo": "vizinho_confundivel",
+      "esperados": [
+        "segregacao_funcoes"
+      ],
+      "previsto": "auditoria_evidencias",
+      "confianca": 0.7885509561647199,
+      "candidatos": [
+        "auditoria_evidencias",
+        "segregacao_funcoes",
+        "sla_prazo",
+        "aprovador_sem_permissao",
+        "base_conhecimento"
+      ],
+      "usou_llm": false,
+      "ms": 55.54590000247117,
+      "zona": "alta",
+      "detalhe": "o auditor quer ver a ata do comitê que aprovou as mudanças",
+      "etapa": "modelo"
+    },
+    {
+      "texto": "não quero pedir perfil novo, quero que tirem um perfil que ninguém mais usa",
+      "tipo": "vizinho_confundivel",
+      "esperados": [
+        "acesso_revogacao"
+      ],
+      "previsto": "acesso_solicitacao",
+      "confianca": 0.43383850708193217,
+      "candidatos": [
+        "acesso_solicitacao",
+        "equipamentos_hardware",
+        "acesso_sailpoint",
+        "segregacao_funcoes",
+        "acesso_revogacao"
+      ],
+      "usou_llm": true,
+      "ms": 18135.90269999986,
+      "zona": "cinzenta",
+      "detalhe": "quero pedir acesso",
+      "etapa": "llm"
+    },
+    {
+      "texto": "não preciso de admin, só quero ver os relatórios do servidor de BI",
+      "tipo": "vizinho_confundivel",
+      "esperados": [
+        "acesso_solicitacao"
+      ],
+      "previsto": "acesso_privilegiado",
+      "confianca": 0.8091689798641633,
+      "candidatos": [
+        "acesso_privilegiado",
+        "jira_relatorios_dashboards",
+        "acesso_solicitacao",
+        "virar_reporter",
+        "sla_prazo"
+      ],
+      "usou_llm": false,
+      "ms": 11.710800001310417,
+      "zona": "alta",
+      "detalhe": "quero solicitar um perfil de admin no Jenkins",
+      "etapa": "modelo"
+    },
+    {
+      "texto": "desbloquear acesso a um site pelo proxy",
+      "tipo": "curta",
+      "esperados": [
+        "politica_excecao"
+      ],
+      "previsto": "senha_desbloqueio",
+      "confianca": 0.622444335791754,
+      "candidatos": [
+        "senha_desbloqueio",
+        "politica_excecao",
+        "acesso_jira_gdu",
+        "acesso_revogacao",
+        "acesso_solicitacao"
+      ],
+      "usou_llm": false,
+      "ms": 13.961000000563217,
+      "zona": "alta",
+      "detalhe": "desbloquear meu usuário",
+      "etapa": "modelo"
+    },
+    {
+      "texto": "não quero abrir mais um incidente, quero que descubram por que cai sempre",
+      "tipo": "vizinho_confundivel",
+      "esperados": [
+        "problema_causa_raiz"
+      ],
+      "previsto": "incidente_abertura",
+      "confianca": 0.5725415355022125,
+      "candidatos": [
+        "incidente_abertura",
+        "problema_causa_raiz",
+        "reabrir_chamado",
+        "concluir_card",
+        "mudanca_abertura"
+      ],
+      "usou_llm": false,
+      "ms": 11.536300000443589,
+      "zona": "alta",
+      "detalhe": "quero abrir incidente",
+      "etapa": "modelo"
+    }
+  ],
+  "parametros": {
+    "bm25": {
+      "k1": 2.0,
+      "b": 0.75,
+      "agregacao": "soma_top3",
+      "tau": 0.5342,
+      "minimo": 17.2,
+      "tau_cinza": 0.5305,
+      "usar_llm": true,
+      "_ajuste": {
+        "cv_f1": 0.7394,
+        "segundos": 5.8,
+        "val_f1": 0.8306,
+        "val_far": 0.05,
+        "val_frr": 0.215,
+        "val_disparo": 0.0,
+        "restricoes_ok": true,
+        "val_zona_cinzenta": 0.148
+      }
+    },
+    "knn": {
+      "k": 7,
+      "visoes": "palavras+caracteres",
+      "sigma": 0.5939,
+      "_ajuste": {
+        "cv_f1": 0.7694,
+        "segundos": 25.7,
+        "val_f1": 0.2907,
+        "val_far": 0.05,
+        "val_frr": 0.78,
+        "val_disparo": 0.0,
+        "restricoes_ok": true
+      }
+    },
+    "tfidf_svm": {
+      "C": 0.5,
+      "visoes": "caracteres",
+      "calibrado": true,
+      "tau": 0.4667,
+      "_ajuste": {
+        "cv_f1": 0.8028,
+        "segundos": 15.1,
+        "val_f1": 0.8402,
+        "val_far": 0.05,
+        "val_frr": 0.21,
+        "val_disparo": 0.0,
+        "restricoes_ok": true
+      }
+    },
+    "tfidf_logreg": {
+      "C": 1,
+      "visoes": "palavras+caracteres",
+      "tau": 0.1293,
+      "_ajuste": {
+        "cv_f1": 0.8005,
+        "segundos": 65.7,
+        "val_f1": 0.8044,
+        "val_far": 0.05,
+        "val_frr": 0.225,
+        "val_disparo": 0.008,
+        "restricoes_ok": true
+      }
+    },
+    "hibrido": {
+      "pesos": {
+        "bm25_rel": 2.83174,
+        "bm25_top1": -0.10704,
+        "bm25_abs": 0.04551,
+        "lr_p": 4.45243,
+        "lr_top1": 0.32798,
+        "svm_p": 4.97961,
+        "svm_top1": -0.05835,
+        "votos": 0.16259,
+        "oov": -1.39963,
+        "oov_x_lr": 0.98721,
+        "oov_x_svm": 0.84393,
+        "oov_x_bm25": -3.09204,
+        "curta": 1.07321,
+        "bm25_max_abs": 0.7152,
+        "lr_max": -1.08392,
+        "svm_max": -0.95865,
+        "_intercepto": -7.38934
+      },
+      "tau_alto": 0.5649,
+      "tau_baixo": 0.2016,
+      "usar_llm": true,
+      "_ajuste": {
+        "amostras_cv": 897,
+        "negativos": 100,
+        "peso_negativos": 10.0,
+        "linhas": 9038,
+        "acerto_top1_cv": 0.7458,
+        "val_f1": 0.8501,
+        "val_far": 0.05,
+        "val_frr": 0.185,
+        "val_disparo": 0.0,
+        "val_zona_cinzenta": 0.148,
+        "restricoes_ok": true
+      }
+    }
+  }
+}

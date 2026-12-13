@@ -1,0 +1,479 @@
+{
+  "info": {
+    "data": "2026-12-13",
+    "fluxos": "config/fluxos.json",
+    "dados": "dados/avaliacao/legado_teste.jsonl",
+    "n_fluxos": 12,
+    "n_treino": 95,
+    "n_itens": 70,
+    "n_escopo": 60,
+    "n_fora": 10,
+    "n_multi": 0,
+    "automacoes": [
+      "concluir_card",
+      "reprocessamento",
+      "virar_reporter"
+    ],
+    "maquina": "Linux x86_64, Python 3.10.12"
+  },
+  "resultados": {
+    "atual": {
+      "n": 70,
+      "n_escopo": 60,
+      "acuracia": 0.36666666666666664,
+      "f1_macro": 0.46845238095238084,
+      "top3": 0.85,
+      "far": 0.0,
+      "frr": 0.5666666666666667,
+      "disparo_errado": 0.014285714285714285,
+      "disparos_errados": 1,
+      "multi_top3": 0.0,
+      "multi_acerto": 0.0,
+      "ms_p50": 3.1291000000237545,
+      "ms_p95": 8.912823249829671,
+      "pct_llm": 0.0,
+      "por_tipo": {
+        "com_card": 0.6666666666666666,
+        "curta": 0.3333333333333333,
+        "erro_digitacao": 0.3333333333333333,
+        "fora_escopo": 1.0,
+        "longa": 0.25,
+        "parafrase": 0.6666666666666666,
+        "vizinho_confundivel": 0.1111111111111111
+      },
+      "confusoes": [
+        [
+          "iac_travado",
+          "cancelado_automaticamente",
+          1
+        ],
+        [
+          "reprocessamento",
+          "concluir_card",
+          1
+        ],
+        [
+          "aprovacao_dba",
+          "acesso_sailpoint",
+          1
+        ],
+        [
+          "aprovador_ferias",
+          "aprovador_sem_permissao",
+          1
+        ]
+      ],
+      "f1_ic95": [
+        0.30563161375661374,
+        0.5697639448341318
+      ],
+      "far_ic95": [
+        0.0,
+        0.0
+      ],
+      "treino_s": 3.7670006349799223e-06
+    },
+    "tfidf_logreg": {
+      "n": 70,
+      "n_escopo": 60,
+      "acuracia": 0.7166666666666667,
+      "f1_macro": 0.7625633625633625,
+      "top3": 0.9333333333333333,
+      "far": 0.3,
+      "frr": 0.13333333333333333,
+      "disparo_errado": 0.02857142857142857,
+      "disparos_errados": 2,
+      "multi_top3": 0.0,
+      "multi_acerto": 0.0,
+      "ms_p50": 1.4700720003020251,
+      "ms_p95": 2.024905150074119,
+      "pct_llm": 0.0,
+      "por_tipo": {
+        "com_card": 0.5833333333333334,
+        "curta": 0.9166666666666666,
+        "erro_digitacao": 0.75,
+        "fora_escopo": 0.7,
+        "longa": 0.8333333333333334,
+        "parafrase": 1.0,
+        "vizinho_confundivel": 0.3333333333333333
+      },
+      "confusoes": [
+        [
+          "aprovador_sem_permissao",
+          "aprovador_ferias",
+          2
+        ],
+        [
+          "iac_travado",
+          "cancelado_automaticamente",
+          1
+        ],
+        [
+          "concluir_card",
+          "reprocessamento",
+          1
+        ],
+        [
+          "cancelado_automaticamente",
+          "iac_travado",
+          1
+        ],
+        [
+          "reprocessamento",
+          "iac_travado",
+          1
+        ],
+        [
+          "virar_reporter",
+          "aprovador_ferias",
+          1
+        ],
+        [
+          "acesso_jira_gdu",
+          "aprovacao_dba",
+          1
+        ],
+        [
+          "cards_gms_gct",
+          "iac_travado",
+          1
+        ]
+      ],
+      "f1_ic95": [
+        0.6208997581366003,
+        0.8484106191652633
+      ],
+      "far_ic95": [
+        0.0,
+        0.625
+      ],
+      "treino_s": 0.5691533839999465
+    },
+    "tfidf_svm": {
+      "n": 70,
+      "n_escopo": 60,
+      "acuracia": 0.65,
+      "f1_macro": 0.755381192881193,
+      "top3": 0.95,
+      "far": 0.3,
+      "frr": 0.3,
+      "disparo_errado": 0.02857142857142857,
+      "disparos_errados": 2,
+      "multi_top3": 0.0,
+      "multi_acerto": 0.0,
+      "ms_p50": 1.3385315000959963,
+      "ms_p95": 1.9795762498688418,
+      "pct_llm": 0.0,
+      "por_tipo": {
+        "com_card": 0.5,
+        "curta": 0.8333333333333334,
+        "erro_digitacao": 0.75,
+        "fora_escopo": 0.7,
+        "longa": 0.75,
+        "parafrase": 1.0,
+        "vizinho_confundivel": 0.2222222222222222
+      },
+      "confusoes": [
+        [
+          "aprovador_sem_permissao",
+          "aprovador_ferias",
+          2
+        ],
+        [
+          "concluir_card",
+          "reprocessamento",
+          1
+        ]
+      ],
+      "f1_ic95": [
+        0.6101723378745437,
+        0.8304413356251591
+      ],
+      "far_ic95": [
+        0.0,
+        0.625
+      ],
+      "treino_s": 0.016950041000200144
+    },
+    "bm25": {
+      "n": 70,
+      "n_escopo": 60,
+      "acuracia": 0.45,
+      "f1_macro": 0.5638227513227513,
+      "top3": 0.8666666666666667,
+      "far": 0.3,
+      "frr": 0.5,
+      "disparo_errado": 0.02857142857142857,
+      "disparos_errados": 2,
+      "multi_top3": 0.0,
+      "multi_acerto": 0.0,
+      "ms_p50": 0.09020100014822674,
+      "ms_p95": 0.2632987503147888,
+      "pct_llm": 0.0,
+      "por_tipo": {
+        "com_card": 0.4166666666666667,
+        "curta": 0.6666666666666666,
+        "erro_digitacao": 0.4166666666666667,
+        "fora_escopo": 0.7,
+        "longa": 0.5833333333333334,
+        "parafrase": 0.6666666666666666,
+        "vizinho_confundivel": 0.0
+      },
+      "confusoes": [
+        [
+          "acesso_sailpoint",
+          "reprocessamento",
+          1
+        ],
+        [
+          "reprocessamento",
+          "iac_travado",
+          1
+        ],
+        [
+          "acesso_jira_gdu",
+          "aprovacao_dba",
+          1
+        ]
+      ],
+      "f1_ic95": [
+        0.3971072463076139,
+        0.649702380952381
+      ],
+      "far_ic95": [
+        0.0,
+        0.625
+      ],
+      "treino_s": 0.002467942000293988
+    },
+    "knn": {
+      "n": 70,
+      "n_escopo": 60,
+      "acuracia": 0.6166666666666667,
+      "f1_macro": 0.6646399896399896,
+      "top3": 0.95,
+      "far": 0.2,
+      "frr": 0.16666666666666666,
+      "disparo_errado": 0.014285714285714285,
+      "disparos_errados": 1,
+      "multi_top3": 0.0,
+      "multi_acerto": 0.0,
+      "ms_p50": 2.315586500117206,
+      "ms_p95": 3.469817299810529,
+      "pct_llm": 0.0,
+      "por_tipo": {
+        "com_card": 0.6666666666666666,
+        "curta": 0.8333333333333334,
+        "erro_digitacao": 0.6666666666666666,
+        "fora_escopo": 0.8,
+        "longa": 0.6666666666666666,
+        "parafrase": 0.6666666666666666,
+        "vizinho_confundivel": 0.1111111111111111
+      },
+      "confusoes": [
+        [
+          "aprovador_sem_permissao",
+          "aprovador_ferias",
+          2
+        ],
+        [
+          "fluxo_gbd",
+          "iac_travado",
+          2
+        ],
+        [
+          "iac_travado",
+          "aprovador_sem_permissao",
+          1
+        ],
+        [
+          "concluir_card",
+          "reprocessamento",
+          1
+        ],
+        [
+          "cancelado_automaticamente",
+          "iac_travado",
+          1
+        ],
+        [
+          "reprocessamento",
+          "iac_travado",
+          1
+        ],
+        [
+          "aprovacao_dba",
+          "acesso_sailpoint",
+          1
+        ],
+        [
+          "aprovador_ferias",
+          "aprovador_sem_permissao",
+          1
+        ],
+        [
+          "acesso_jira_gdu",
+          "aprovacao_dba",
+          1
+        ],
+        [
+          "aprovacao_dba",
+          "acesso_jira_gdu",
+          1
+        ]
+      ],
+      "f1_ic95": [
+        0.5118460012210012,
+        0.7604569962042789
+      ],
+      "far_ic95": [
+        0.0,
+        0.5
+      ],
+      "treino_s": 0.034159052999712
+    },
+    "hibrido H1": {
+      "n": 70,
+      "n_escopo": 60,
+      "acuracia": 0.65,
+      "f1_macro": 0.7087301587301588,
+      "top3": 0.95,
+      "far": 0.3,
+      "frr": 0.18333333333333332,
+      "disparo_errado": 0.02857142857142857,
+      "disparos_errados": 2,
+      "multi_top3": 0.0,
+      "multi_acerto": 0.0,
+      "ms_p50": 1.5544140001111373,
+      "ms_p95": 2.3082861005150335,
+      "pct_llm": 0.0,
+      "por_tipo": {
+        "com_card": 0.6666666666666666,
+        "curta": 0.75,
+        "erro_digitacao": 0.5,
+        "fora_escopo": 0.7,
+        "longa": 0.9166666666666666,
+        "parafrase": 1.0,
+        "vizinho_confundivel": 0.2222222222222222
+      },
+      "confusoes": [
+        [
+          "aprovador_sem_permissao",
+          "aprovador_ferias",
+          2
+        ],
+        [
+          "iac_travado",
+          "cancelado_automaticamente",
+          1
+        ],
+        [
+          "concluir_card",
+          "reprocessamento",
+          1
+        ],
+        [
+          "cancelado_automaticamente",
+          "iac_travado",
+          1
+        ],
+        [
+          "reprocessamento",
+          "iac_travado",
+          1
+        ],
+        [
+          "virar_reporter",
+          "aprovador_ferias",
+          1
+        ],
+        [
+          "acesso_jira_gdu",
+          "aprovacao_dba",
+          1
+        ],
+        [
+          "fluxo_gbd",
+          "iac_travado",
+          1
+        ],
+        [
+          "cards_gms_gct",
+          "iac_travado",
+          1
+        ]
+      ],
+      "f1_ic95": [
+        0.5693842697335344,
+        0.8011772486772486
+      ],
+      "far_ic95": [
+        0.0,
+        0.625
+      ],
+      "treino_s": 0.042359671999292914
+    }
+  },
+  "nao_avaliados": {
+    "hibrido H2": "Ollama indisponível",
+    "llm": "Ollama indisponível"
+  },
+  "vencedor": null,
+  "explicacao": "nenhum método atende às restrições (eliminados: bm25, hibrido H1, knn, tfidf_logreg, tfidf_svm)",
+  "erros_vencedor": [],
+  "parametros": {
+    "tfidf_logreg": {
+      "C": 10,
+      "visoes": "palavras+caracteres",
+      "tau": 0.2408,
+      "_ajuste": {
+        "cv_f1": 0.92,
+        "segundos": 2.7,
+        "limiar": "percentil 10 da confiança fora-da-dobra (sem validação)"
+      }
+    },
+    "tfidf_svm": {
+      "C": 0.5,
+      "visoes": "palavras+caracteres",
+      "calibrado": false,
+      "tau": 0.1434,
+      "_ajuste": {
+        "cv_f1": 0.9067,
+        "segundos": 0.9,
+        "limiar": "percentil 10 da confiança fora-da-dobra (sem validação)"
+      }
+    },
+    "bm25": {
+      "k1": 1.2,
+      "b": 0.9,
+      "agregacao": "soma_top3",
+      "tau": 0.5871,
+      "_ajuste": {
+        "cv_f1": 0.845,
+        "segundos": 0.3,
+        "limiar": "percentil 10 da confiança fora-da-dobra (sem validação)"
+      }
+    },
+    "knn": {
+      "k": 5,
+      "visoes": "palavras+caracteres",
+      "sigma": 0.3471,
+      "_ajuste": {
+        "cv_f1": 0.8428,
+        "segundos": 1.2,
+        "limiar": "percentil 10 da confiança fora-da-dobra (sem validação)"
+      }
+    },
+    "hibrido": {
+      "modelo_a": "tfidf_logreg",
+      "w": 0.7,
+      "fusao": "prob_bm25",
+      "tau_alto": 0.4019,
+      "tau_baixo": 0.2813,
+      "usar_llm": true,
+      "_ajuste": {
+        "limiar": "sem validação: tau_alto = percentil 10 da confiança do LR fora-da-dobra"
+      }
+    }
+  }
+}

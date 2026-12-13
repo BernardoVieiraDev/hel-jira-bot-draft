@@ -1,0 +1,158 @@
+{
+  "fluxos_itsm.json": {
+    "bm25": {
+      "k1": 2.0,
+      "b": 0.75,
+      "agregacao": "soma_top3",
+      "tau": 0.5342,
+      "minimo": 17.2,
+      "tau_cinza": 0.5305,
+      "usar_llm": true,
+      "_ajuste": {
+        "cv_f1": 0.7394,
+        "segundos": 5.8,
+        "val_f1": 0.8306,
+        "val_far": 0.05,
+        "val_frr": 0.215,
+        "val_disparo": 0.0,
+        "restricoes_ok": true,
+        "val_zona_cinzenta": 0.148
+      }
+    },
+    "knn": {
+      "k": 7,
+      "visoes": "palavras+caracteres",
+      "sigma": 0.5939,
+      "_ajuste": {
+        "cv_f1": 0.7694,
+        "segundos": 25.7,
+        "val_f1": 0.2907,
+        "val_far": 0.05,
+        "val_frr": 0.78,
+        "val_disparo": 0.0,
+        "restricoes_ok": true
+      }
+    },
+    "tfidf_svm": {
+      "C": 0.5,
+      "visoes": "caracteres",
+      "calibrado": true,
+      "tau": 0.4667,
+      "_ajuste": {
+        "cv_f1": 0.8028,
+        "segundos": 15.1,
+        "val_f1": 0.8402,
+        "val_far": 0.05,
+        "val_frr": 0.21,
+        "val_disparo": 0.0,
+        "restricoes_ok": true
+      }
+    },
+    "tfidf_logreg": {
+      "C": 1,
+      "visoes": "palavras+caracteres",
+      "tau": 0.1293,
+      "_ajuste": {
+        "cv_f1": 0.8005,
+        "segundos": 65.7,
+        "val_f1": 0.8044,
+        "val_far": 0.05,
+        "val_frr": 0.225,
+        "val_disparo": 0.008,
+        "restricoes_ok": true
+      }
+    },
+    "hibrido": {
+      "pesos": {
+        "bm25_rel": 2.83174,
+        "bm25_top1": -0.10704,
+        "bm25_abs": 0.04551,
+        "lr_p": 4.45243,
+        "lr_top1": 0.32798,
+        "svm_p": 4.97961,
+        "svm_top1": -0.05835,
+        "votos": 0.16259,
+        "oov": -1.39963,
+        "oov_x_lr": 0.98721,
+        "oov_x_svm": 0.84393,
+        "oov_x_bm25": -3.09204,
+        "curta": 1.07321,
+        "bm25_max_abs": 0.7152,
+        "lr_max": -1.08392,
+        "svm_max": -0.95865,
+        "_intercepto": -7.38934
+      },
+      "tau_alto": 0.5649,
+      "tau_baixo": 0.2016,
+      "usar_llm": true,
+      "_ajuste": {
+        "amostras_cv": 897,
+        "negativos": 100,
+        "peso_negativos": 10.0,
+        "linhas": 9038,
+        "acerto_top1_cv": 0.7458,
+        "val_f1": 0.8501,
+        "val_far": 0.05,
+        "val_frr": 0.185,
+        "val_disparo": 0.0,
+        "val_zona_cinzenta": 0.148,
+        "restricoes_ok": true
+      }
+    }
+  },
+  "fluxos.json": {
+    "tfidf_logreg": {
+      "C": 10,
+      "visoes": "palavras+caracteres",
+      "tau": 0.2408,
+      "_ajuste": {
+        "cv_f1": 0.92,
+        "segundos": 2.7,
+        "limiar": "percentil 10 da confiança fora-da-dobra (sem validação)"
+      }
+    },
+    "tfidf_svm": {
+      "C": 0.5,
+      "visoes": "palavras+caracteres",
+      "calibrado": false,
+      "tau": 0.1434,
+      "_ajuste": {
+        "cv_f1": 0.9067,
+        "segundos": 0.9,
+        "limiar": "percentil 10 da confiança fora-da-dobra (sem validação)"
+      }
+    },
+    "bm25": {
+      "k1": 1.2,
+      "b": 0.9,
+      "agregacao": "soma_top3",
+      "tau": 0.5871,
+      "_ajuste": {
+        "cv_f1": 0.845,
+        "segundos": 0.3,
+        "limiar": "percentil 10 da confiança fora-da-dobra (sem validação)"
+      }
+    },
+    "knn": {
+      "k": 5,
+      "visoes": "palavras+caracteres",
+      "sigma": 0.3471,
+      "_ajuste": {
+        "cv_f1": 0.8428,
+        "segundos": 1.2,
+        "limiar": "percentil 10 da confiança fora-da-dobra (sem validação)"
+      }
+    },
+    "hibrido": {
+      "modelo_a": "tfidf_logreg",
+      "w": 0.7,
+      "fusao": "prob_bm25",
+      "tau_alto": 0.4019,
+      "tau_baixo": 0.2813,
+      "usar_llm": true,
+      "_ajuste": {
+        "limiar": "sem validação: tau_alto = percentil 10 da confiança do LR fora-da-dobra"
+      }
+    }
+  }
+}

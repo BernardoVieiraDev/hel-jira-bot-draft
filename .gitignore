@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+logs/
+bot.log*
+config/fluxos.backup.json
+
+# Arquivos para revisão humana (podem conter mensagens reais do log)
+dados/revisao/

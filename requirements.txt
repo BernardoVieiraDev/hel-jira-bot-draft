@@ -1,0 +1,5 @@
+slack_bolt
+# Estratégias de classificação além do "atual" (tfidf_logreg, tfidf_svm, knn, hibrido) e o benchmark
+scikit-learn
+# Uso de LLM local (opcional; só com LLM_ATIVO=1 ou nas ferramentas/benchmark)
+ollama

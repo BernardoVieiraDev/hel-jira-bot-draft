@@ -1,0 +1,210 @@
+{"texto": "tem algum passo a passo de como configurar a VPN no Mac?", "esperado": "base_conhecimento", "tipo": "parafrase"}
+{"texto": "campanha de certificação aberta", "esperado": "acesso_recertificacao", "tipo": "curta"}
+{"texto": "o GBD não anda porque o dono do produto está de férias", "esperado": "fluxo_gbd", "tipo": "vizinho_confundivel"}
+{"texto": "o PRB-140 já tem correção definitiva?", "esperado": "problema_causa_raiz", "tipo": "com_card"}
+{"texto": "meu pedido na ferramenta de identidades foi aprovado mas o perfil não apareceu no sistema", "esperado": "acesso_sailpoint", "tipo": "parafrase"}
+{"texto": "qual o praso de atendimento de acesso?", "esperado": "sla_prazo", "tipo": "erro_digitacao"}
+{"texto": "coloca eu de solicitnte no chamado do estagiário", "esperado": "virar_reporter", "tipo": "erro_digitacao"}
+{"texto": "finaliza o crad pra mim pfv", "esperado": "concluir_card", "tipo": "erro_digitacao"}
+{"texto": "queria que ninguém conseguisse abrir chamado sem informar o centro de custo", "esperado": "jira_workflow_campos", "tipo": "parafrase"}
+{"texto": "a conta de serviço de admin parou de autenticar depois da rotação do cofre", "esperado": "acesso_privilegiado", "tipo": "vizinho_confundivel"}
+{"texto": "posso trabalhar remoto na quinta?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "criar bord pro squad", "esperado": "jira_projeto_board", "tipo": "erro_digitacao"}
+{"texto": "trocar mouse quebrado", "esperado": "equipamentos_hardware", "tipo": "curta"}
+{"texto": "alguém recomenda um livro de liderança?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "conta do terceirizado vencida", "esperado": "fornecedores_terceiros", "tipo": "curta"}
+{"texto": "o portal de vendas não abre pra ninguém desde cedo", "esperado": "incidente_abertura", "tipo": "parafrase"}
+{"texto": "como deixo o slide mais bonito?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "abre a mudança da migração e já inclui na reunião de aprovação dessa semana", "esperados": ["mudanca_abertura", "mudanca_cab"], "tipo": "multi"}
+{"texto": "não consigo abrir os cards do projeto de governança no Jira, diz sem permissão", "esperado": "acesso_jira_gdu", "tipo": "parafrase"}
+{"texto": "SD-9480: pedido para manter porta 21 aberta mesmo fora do padrão", "esperado": "politica_excecao", "tipo": "com_card"}
+{"texto": "o card está em nome do meu colega, quero ficar como solicitante", "esperado": "virar_reporter", "tipo": "parafrase"}
+{"texto": "a exceção aprovada gera um risco, onde formalizo?", "esperado": "risco_ti", "tipo": "vizinho_confundivel"}
+{"texto": "abri o INC-3500 sobre o erro no faturamento, está certo?", "esperado": "incidente_abertura", "tipo": "com_card"}
+{"texto": "pedido travado no sailpoin desde segunda", "esperado": "acesso_sailpoint", "tipo": "erro_digitacao"}
+{"texto": "acesso ao Jira Align", "esperado": "acesso_solicitacao", "tipo": "curta"}
+{"texto": "conflito de perfis no ERP", "esperado": "segregacao_funcoes", "tipo": "curta"}
+{"texto": "relatorio do jria por responsavel", "esperado": "jira_relatorios_dashboards", "tipo": "erro_digitacao"}
+{"texto": "status novo no workflow", "esperado": "jira_workflow_campos", "tipo": "curta"}
+{"texto": "aprovador sem acesso ao card", "esperado": "aprovador_sem_permissao", "tipo": "curta"}
+{"texto": "o storage antigo perde garantia mês que vem, onde formalizo isso como ameaça?", "esperado": "risco_ti", "tipo": "parafrase"}
+{"texto": "tem restaurante italiano aqui perto?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "já resolveu, podem encerrar meu chamado", "esperado": "concluir_card", "tipo": "parafrase"}
+{"texto": "grant no Postgres de homologação", "esperado": "aprovacao_dba", "tipo": "curta"}
+{"texto": "licença do Confluence pra mim", "esperado": "acesso_jira_gdu", "tipo": "curta"}
+{"texto": "não preciso de admin, só quero ver os relatórios do servidor de BI", "esperado": "acesso_solicitacao", "tipo": "vizinho_confundivel"}
+{"texto": "meu pedido de perfil foi negado porque conflita com outro que eu já tenho", "esperado": "segregacao_funcoes", "tipo": "parafrase"}
+{"texto": "onde acho o tutoral de assinatura de e-mail?", "esperado": "base_conhecimento", "tipo": "erro_digitacao"}
+{"texto": "como monto um filtro com os chamados abertos do meu time?", "esperado": "jira_relatorios_dashboards", "tipo": "parafrase"}
+{"texto": "previsão do meu pedido", "esperado": "sla_prazo", "tipo": "curta"}
+{"texto": "GDU-790 pediu relatório mensal de chamados", "esperado": "jira_relatorios_dashboards", "tipo": "com_card"}
+{"texto": "vou sair mais cedo pra consulta médica", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "como cadastra uma gmud pra atualizaçao do banco?", "esperado": "mudanca_abertura", "tipo": "erro_digitacao"}
+{"texto": "alguém sabe que horas fecha o refeitório?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "preciso do recibo do curso que fiz", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "preciso do Visio, como consigo uma licença?", "esperado": "licencas_software", "tipo": "parafrase"}
+{"texto": "atualizar matriz de risco", "esperado": "risco_ti", "tipo": "curta"}
+{"texto": "a GMUD-350 precisa ser emergencial", "esperado": "mudanca_emergencial", "tipo": "com_card"}
+{"texto": "pode fechar o SD-9970, está ok", "esperado": "concluir_card", "tipo": "com_card"}
+{"texto": "aprovadro esta de ferias e o card parou", "esperado": "aprovador_ferias", "tipo": "erro_digitacao"}
+{"texto": "nada anda porque o pedido está esquecido com a equipe que não cuida disso", "esperado": "transferir_fila", "tipo": "vizinho_confundivel"}
+{"texto": "preciso entrar no sistema de compras pra consultar pedidos, como consigo o perfil?", "esperado": "acesso_solicitacao", "tipo": "parafrase"}
+{"texto": "quem está atendendo meu pedido é o time de banco, mas o assunto é de rede", "esperado": "transferir_fila", "tipo": "parafrase"}
+{"texto": "como indico um amigo pra vaga?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "GMUD-270 passou no comitê ou voltou?", "esperado": "mudanca_cab", "tipo": "com_card"}
+{"texto": "SD-4700 está no nome do Paulo, mas quem pediu fui eu", "esperado": "virar_reporter", "tipo": "com_card"}
+{"texto": "janela de manutensão do domingo está livre?", "esperado": "janela_congelamento", "tipo": "erro_digitacao"}
+{"texto": "a liçensa do office expirou", "esperado": "licencas_software", "tipo": "erro_digitacao"}
+{"texto": "renovar licença do Adobe", "esperado": "licencas_software", "tipo": "curta"}
+{"texto": "GMS-1120 parado em triagem", "esperado": "cards_gms_gct", "tipo": "com_card"}
+{"texto": "dashboard de indicadores", "esperado": "jira_relatorios_dashboards", "tipo": "curta"}
+{"texto": "como funciona o auxílio creche?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "calendário de freeze", "esperado": "janela_congelamento", "tipo": "curta"}
+{"texto": "quem ganhou a rifa?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "a tela do meu notebook está piscando e apagando", "esperado": "equipamentos_hardware", "tipo": "parafrase"}
+{"texto": "não precisa reabrir nem cancelar, só fechar porque deu certo", "esperado": "concluir_card", "tipo": "vizinho_confundivel"}
+{"texto": "o card travou porque a sincronização com o sistema de folha deu timeout", "esperado": "reprocessamento", "tipo": "vizinho_confundivel"}
+{"texto": "segunda é ponto facultativo?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "o auditor quer ver como tratamos quem tem cadastrar e aprovar ao mesmo tempo", "esperado": "segregacao_funcoes", "tipo": "vizinho_confundivel"}
+{"texto": "não quero reprocessar nada, só que o card mude de etapa", "esperado": "card_travado", "tipo": "vizinho_confundivel"}
+{"texto": "o sistema caiu de novo e o chamado ainda está como prioridade baixa", "esperado": "incidente_escalonamento", "tipo": "vizinho_confundivel"}
+{"texto": "no GMS pede um horário de execução, que data eu coloco?", "esperado": "cards_gms_gct", "tipo": "vizinho_confundivel"}
+{"texto": "Um analista foi transferido para outra empresa do grupo na semana passada, mas continua conseguindo entrar no sistema financeiro e na pasta de contratos; precisamos cortar esses acessos ainda hoje.", "esperado": "acesso_revogacao", "tipo": "longa"}
+{"texto": "o banheiro feminino está em manutenção", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "tem vaga aberta pro time de marketing?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "o card ta travado no aguardando execusão", "esperado": "card_travado", "tipo": "erro_digitacao"}
+{"texto": "que horas começa a palestra de segurança do trabalho?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "a regra que muda o status dos cards está errada no projeto todo", "esperado": "jira_workflow_campos", "tipo": "vizinho_confundivel"}
+{"texto": "INC-2150 afeta todas as filiais, aumenta a criticidade", "esperado": "incidente_escalonamento", "tipo": "com_card"}
+{"texto": "não é admin, preciso só ler duas tabelas na base de produção", "esperado": "aprovacao_dba", "tipo": "vizinho_confundivel"}
+{"texto": "o KB-340 está com instruções antigas", "esperado": "base_conhecimento", "tipo": "com_card"}
+{"texto": "kkkk boa", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "alguém tem fita crepe?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "vai ter amigo secreto esse ano?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "senha expirada no VPN", "esperado": "senha_desbloqueio", "tipo": "curta"}
+{"texto": "GBD-1290 parado esperando o responsável do produto", "esperado": "fluxo_gbd", "tipo": "com_card"}
+{"texto": "como ninguém aprovou a tempo, o robô matou meu pedido", "esperado": "cancelado_automaticamente", "tipo": "vizinho_confundivel"}
+{"texto": "como solisito permição na pasta da diretoria?", "esperado": "acesso_solicitacao", "tipo": "erro_digitacao"}
+{"texto": "como reservo o auditório pra sexta?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "como formalizo a alteração do servidor de arquivos marcada para o mês que vem?", "esperado": "mudanca_abertura", "tipo": "parafrase"}
+{"texto": "o IAC-2510 está parado no mesmo status", "esperado": "card_travado", "tipo": "com_card"}
+{"texto": "quando sai a primeira parcela do décimo terceiro?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "alguém divide um táxi até a rodoviária?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "preciso usar pendrive no notebook para um projeto, como libero?", "esperado": "politica_excecao", "tipo": "parafrase"}
+{"texto": "o SD-6780 pede o item de configuração afetado, onde acho?", "esperado": "cmdb_itens_configuracao", "tipo": "com_card"}
+{"texto": "pra auditoria de sexta preciso mandar a lista de riscos de tecnologia com os planos de ação", "esperados": ["auditoria_evidencias", "risco_ti"], "tipo": "multi"}
+{"texto": "o substituto do gestor de férias ainda não foi definido, quem aprova?", "esperado": "aprovador_ferias", "tipo": "vizinho_confundivel"}
+{"texto": "dono do serviço de e-mail", "esperado": "cmdb_itens_configuracao", "tipo": "curta"}
+{"texto": "a aprovadora está de férias e o substituto não consegue aprovar", "esperados": ["aprovador_ferias", "aprovador_sem_permissao"], "tipo": "multi"}
+{"texto": "o aprovador que aparece no IIQ é meu antigo gestor, que mudou de área", "esperado": "acesso_sailpoint", "tipo": "vizinho_confundivel"}
+{"texto": "resultado do comitê de mudanças", "esperado": "mudanca_cab", "tipo": "curta"}
+{"texto": "SD-7350: falta assinatura do Figma pro designer novo", "esperado": "licencas_software", "tipo": "com_card"}
+{"texto": "precisamos de uma ponte com os gestores agora", "esperado": "incidente_escalonamento", "tipo": "curta"}
+{"texto": "marcaram como resolvido mas o problema continua igual", "esperado": "reabrir_chamado", "tipo": "parafrase"}
+{"texto": "preciso de post-it amarelo", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "qual o horário do ambulatório?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "o estagiário terminou o contrato hoje, tirem os acessos dele", "esperado": "acesso_revogacao", "tipo": "parafrase"}
+{"texto": "meu chamado foi canselado sozinho", "esperado": "cancelado_automaticamente", "tipo": "erro_digitacao"}
+{"texto": "a GMUD-180 pede análise de risco, o que escrevo?", "esperado": "mudanca_abertura", "tipo": "com_card"}
+{"texto": "a cafeteira do 3º andar vazou", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "como faço soma condicional no Excel?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "apontamento da auditora externa, como respondo?", "esperado": "auditoria_evidencias", "tipo": "erro_digitacao"}
+{"texto": "a demanda GBD está esperando o aceite da área de negócio há uma semana", "esperado": "fluxo_gbd", "tipo": "parafrase"}
+{"texto": "esse incidente está parando todas as lojas, precisa ir para prioridade máxima", "esperado": "incidente_escalonamento", "tipo": "parafrase"}
+{"texto": "o gestor está no campo de aprovadores mas o Jira diz que ele não tem licença", "esperado": "aprovador_sem_permissao", "tipo": "vizinho_confundivel"}
+{"texto": "meu chefe abre o card e não acha onde aprovar", "esperado": "aprovador_sem_permissao", "tipo": "parafrase"}
+{"texto": "dá tempo da minha alteração ser votada antes do deploy de sábado?", "esperado": "mudanca_cab", "tipo": "parafrase"}
+{"texto": "qual a última data liberada pra deploy em dezembro?", "esperado": "janela_congelamento", "tipo": "parafrase"}
+{"texto": "parabéns pelo prêmio, Joana!", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "como peço segunda via do holerite?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "não é o responsável que eu quero trocar, é o relator", "esperado": "virar_reporter", "tipo": "vizinho_confundivel"}
+{"texto": "guia do autoatendimento", "esperado": "base_conhecimento", "tipo": "curta"}
+{"texto": "a fatura do cartão corporativo veio com cobrança duplicada", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "CRM fora do ar", "esperado": "incidente_abertura", "tipo": "curta"}
+{"texto": "o SD-7302 saiu do SailPoint com status de erro", "esperado": "acesso_sailpoint", "tipo": "com_card"}
+{"texto": "SD-9950 com erro de integração, precisa reenviar", "esperado": "reprocessamento", "tipo": "com_card"}
+{"texto": "qual a cobertura do seguro de vida da empresa?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "valeu, tamo junto", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "o SD-330 precisa ficar no meu nome e pode encerrar, o problema sumiu", "esperados": ["virar_reporter", "concluir_card"], "tipo": "multi"}
+{"texto": "o GDU-580 é pedido de board novo", "esperado": "jira_projeto_board", "tipo": "com_card"}
+{"texto": "o lider recebe erro de permisão quando vai aprovar", "esperado": "aprovador_sem_permissao", "tipo": "erro_digitacao"}
+{"texto": "alguém tem o contato do buffet da festa?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "quero ficar com admin local mesmo sabendo que a política não permite", "esperado": "politica_excecao", "tipo": "vizinho_confundivel"}
+{"texto": "o elevador social parou de novo", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "cria um board pro time e um dashboard com os chamados abertos", "esperados": ["jira_projeto_board", "jira_relatorios_dashboards"], "tipo": "multi"}
+{"texto": "SD-8950 precisa ir pro time de redes", "esperado": "transferir_fila", "tipo": "com_card"}
+{"texto": "a GMUD-420 cai dentro do período bloqueado?", "esperado": "janela_congelamento", "tipo": "com_card"}
+{"texto": "o sistema de ponto cayu pra todo mundo", "esperado": "incidente_abertura", "tipo": "erro_digitacao"}
+{"texto": "SD-8990 é a substituição do meu monitor com listras", "esperado": "equipamentos_hardware", "tipo": "com_card"}
+{"texto": "o RISK-70 precisa de novo prazo no plano de ação", "esperado": "risco_ti", "tipo": "com_card"}
+{"texto": "GDU-660 é pedido de automação nova", "esperado": "jira_workflow_campos", "tipo": "com_card"}
+{"texto": "travei o usuário de tanto errar a senha", "esperado": "senha_desbloqueio", "tipo": "parafrase"}
+{"texto": "quero reabri o chamado de ontem", "esperado": "reabrir_chamado", "tipo": "erro_digitacao"}
+{"texto": "qual o ramal da recepção?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "concluíram meu card por engano, o acesso não funciona", "esperado": "reabrir_chamado", "tipo": "vizinho_confundivel"}
+{"texto": "faz quase uma semana que mandei e nenhuma resposta até agora", "esperado": "sla_prazo", "tipo": "parafrase"}
+{"texto": "esse erro volta toda segunda-feira, alguém vai investigar a origem?", "esperado": "problema_causa_raiz", "tipo": "parafrase"}
+{"texto": "como cadastro um servidor novo no inventário de TI?", "esperado": "cmdb_itens_configuracao", "tipo": "parafrase"}
+{"texto": "na GMUD pede o ativo afetado e o servidor novo não aparece na lista", "esperado": "cmdb_itens_configuracao", "tipo": "vizinho_confundivel"}
+{"texto": "meu card da fila GCT voltou pedindo informação de impacto", "esperado": "cards_gms_gct", "tipo": "parafrase"}
+{"texto": "hotfix urgente hoje", "esperado": "mudanca_emergencial", "tipo": "curta"}
+{"texto": "o auditor pediu prints das aprovações de acesso do semestre", "esperado": "auditoria_evidencias", "tipo": "parafrase"}
+{"texto": "meu tecaldo não digita algumas letras", "esperado": "equipamentos_hardware", "tipo": "erro_digitacao"}
+{"texto": "o envio do meu pedido pro SAP deu falha, alguém consegue disparar outra vez?", "esperado": "reprocessamento", "tipo": "parafrase"}
+{"texto": "alguém traduz essa frase pro espanhol?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "a planilha de escala do plantão de vendas foi atualizada?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "preciso virar administrador do servidor por algumas horas na janela de sábado", "esperado": "acesso_privilegiado", "tipo": "parafrase"}
+{"texto": "tudo bem usar CPF real de cliente na homologação?", "esperado": "lgpd_dados_pessoais", "tipo": "parafrase"}
+{"texto": "preciso de licença do Project e de um monitor novo", "esperados": ["licencas_software", "equipamentos_hardware"], "tipo": "multi"}
+{"texto": "não quero abrir mais um incidente, quero que descubram por que cai sempre", "esperado": "problema_causa_raiz", "tipo": "vizinho_confundivel"}
+{"texto": "meu card não sai de Em Análise desde quinta", "esperado": "card_travado", "tipo": "parafrase"}
+{"texto": "o sistema de vendas caiu, abre o incidente e sobe pra P1", "esperados": ["incidente_abertura", "incidente_escalonamento"], "tipo": "multi"}
+{"texto": "nosso squad precisa de um lugar no Jira pra organizar as sprints", "esperado": "jira_projeto_board", "tipo": "parafrase"}
+{"texto": "SD-2455 está esperando o DBA faz 4 dias", "esperado": "aprovacao_dba", "tipo": "com_card"}
+{"texto": "quem aprova o negocio no gdb?", "esperado": "fluxo_gbd", "tipo": "erro_digitacao"}
+{"texto": "a agência parceira quer a lista de e-mails dos clientes, podemos mandar?", "esperado": "lgpd_dados_pessoais", "tipo": "vizinho_confundivel"}
+{"texto": "o SD-1450 já estourou o SLA?", "esperado": "sla_prazo", "tipo": "com_card"}
+{"texto": "SD-6720 cadastro de prestador de serviço", "esperado": "fornecedores_terceiros", "tipo": "com_card"}
+{"texto": "o GDU-512 já foi atendido?", "esperado": "acesso_jira_gdu", "tipo": "com_card"}
+{"texto": "SD-7820 é coleta de evidências da auditoria interna", "esperado": "auditoria_evidencias", "tipo": "com_card"}
+{"texto": "quem aprova meus cards enquanto minha gestora está de licença?", "esperado": "aprovador_ferias", "tipo": "parafrase"}
+{"texto": "a lâmpada do corredor queimou", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "mandaram meu tíquete pro N1 erado, era pro time de infra", "esperado": "transferir_fila", "tipo": "erro_digitacao"}
+{"texto": "SD-7155 reprovado por SoD, como sigo?", "esperado": "segregacao_funcoes", "tipo": "com_card"}
+{"texto": "SD-8870: um ex-cliente quer saber que informações temos dele", "esperado": "lgpd_dados_pessoais", "tipo": "com_card"}
+{"texto": "não quero pedir perfil novo, quero que tirem um perfil que ninguém mais usa", "esperado": "acesso_revogacao", "tipo": "vizinho_confundivel"}
+{"texto": "acordei e minha solicitação estava encerrada como cancelada, não fui eu", "esperado": "cancelado_automaticamente", "tipo": "parafrase"}
+{"texto": "o IAC-610 não sai do status e ainda está com o time que não é responsável", "esperados": ["card_travado", "transferir_fila"], "tipo": "multi"}
+{"texto": "o terceiro vai receber a base de clientes, precisa avaliar a empresa e mascarar os dados", "esperados": ["fornecedores_terceiros", "lgpd_dados_pessoais"], "tipo": "multi"}
+{"texto": "qual a pauta da reunião de amanhã?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "o suporte da Oracle quer entrar no nosso ambiente por uma semana, como libero?", "esperado": "fornecedores_terceiros", "tipo": "vizinho_confundivel"}
+{"texto": "quando sai a PLR desse ano?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "fecharam meu chamado sem resolver e já passou do prazo, reabre e me dá uma previsão", "esperados": ["reabrir_chamado", "sla_prazo"], "tipo": "multi"}
+{"texto": "bom dia galera", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "muito obrigado, resolvido!", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "SD-3420 apareceu cancelado pelo robô", "esperado": "cancelado_automaticamente", "tipo": "com_card"}
+{"texto": "sem aceso ao espaço do confluense do time", "esperado": "acesso_jira_gdu", "tipo": "erro_digitacao"}
+{"texto": "vamos contratar uma consultoria, quem faz a avaliação de segurança deles?", "esperado": "fornecedores_terceiros", "tipo": "parafrase"}
+{"texto": "a revisão periódica mostra gente que já foi desligada, eu só marco revogar?", "esperado": "acesso_recertificacao", "tipo": "vizinho_confundivel"}
+{"texto": "o bug está corrompendo pedidos, a correção precisa subir esta noite sem esperar quinta", "esperado": "mudanca_emergencial", "tipo": "parafrase"}
+{"texto": "anonimização de CPF", "esperado": "lgpd_dados_pessoais", "tipo": "curta"}
+{"texto": "SD-3150 é o pedido de reset da minha senha, alguém pega?", "esperado": "senha_desbloqueio", "tipo": "com_card"}
+{"texto": "o SD-4650 foi fechado sem solução, volta ele", "esperado": "reabrir_chamado", "tipo": "com_card"}
+{"texto": "retirar senha no cofre", "esperado": "acesso_privilegiado", "tipo": "curta"}
+{"texto": "registrei a mudança ontem, quando sai a aprovação do comitê?", "esperado": "mudanca_cab", "tipo": "vizinho_confundivel"}
+{"texto": "estamos no período de congelamento mas o patch de segurança tem que entrar hoje", "esperado": "mudanca_emergencial", "tipo": "vizinho_confundivel"}
+{"texto": "o autenticaodr nao manda codigo", "esperado": "senha_desbloqueio", "tipo": "erro_digitacao"}
+{"texto": "SD-6905: bloquear a conta do consultor que saiu", "esperado": "acesso_revogacao", "tipo": "com_card"}
+{"texto": "reprocesa o card por favor", "esperado": "reprocessamento", "tipo": "erro_digitacao"}
+{"texto": "desbloquear acesso a um site pelo proxy", "esperado": "politica_excecao", "tipo": "curta"}
+{"texto": "nao terminei a revizão trimestral dos acessos", "esperado": "acesso_recertificacao", "tipo": "erro_digitacao"}
+{"texto": "espaço novo no Jira pro time", "esperado": "jira_projeto_board", "tipo": "curta"}
+{"texto": "análise da recorrência", "esperado": "problema_causa_raiz", "tipo": "curta"}
+{"texto": "o líder já liberou, agora só falta o time de banco aprovar meu acesso ao Oracle", "esperado": "aprovacao_dba", "tipo": "parafrase"}
+{"texto": "prazo das evidências", "esperado": "auditoria_evidencias", "tipo": "curta"}
+{"texto": "elevasão temporaria de admin na minha maquina", "esperado": "acesso_privilegiado", "tipo": "erro_digitacao"}
+{"texto": "recebi uma lista pra confirmar quem do meu time ainda precisa de acesso, o que acontece se eu atrasar?", "esperado": "acesso_recertificacao", "tipo": "parafrase"}
+{"texto": "onde fica a sala Pantanal?", "esperado": null, "tipo": "fora_escopo"}
+{"texto": "registrar uma GMUD", "esperado": "mudanca_abertura", "tipo": "curta"}
+{"texto": "SD-4620: o aprovador está fora até dia 15, dá pra trocar?", "esperado": "aprovador_ferias", "tipo": "com_card"}
+{"texto": "o gtc-330 nao anda", "esperado": "cards_gms_gct", "tipo": "erro_digitacao"}
